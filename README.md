@@ -2,16 +2,21 @@
 <div align="center">
 
 <h3>AI evaluation · task and verifier authoring · backend engineering</h3>
+<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=38&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=900&lines=%3E+I+build+the+gates+agents+have+to+pass." alt="> I build the gates agents have to pass." />
+
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=38&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=750&height=90&lines=%3E+I+make+agents+prove+it." alt="I make agents prove it." />
+
 
 <br/><br/>
 
 <p>
-I turn domain problems into executable benchmark tasks: the environment, the<br/>
-reference solution and the scorer, across data engineering, STEM and CFD.
+<p>
+  I convert complex technical challenges into reproducible evaluation tasks: the runtime<br/>
+  sandbox, the gold patch, and the deterministic verifier across data engineering, STEM, and CFD.
+</p>
+
 </p>
 
 <br/>
@@ -133,6 +138,18 @@ reference solution, and a scorer strict enough that a plausible-looking wrong an
 - Recorded 92% pass rate for GPT-OSS-120B versus 28% for Qwen2.5-Coder 7B.
 
 - Built a Numba-based backtesting engine processing 25,000 parameter combinations in under one second.
+  
+- ### 04 / Deterministic AI Agent Evaluation Harness
+
+**Sandboxed Benchmark & Verification Engine**
+
+[GitHub Repository](https://github.com/Miftahul87/deterministic-agent-eval-harness)
+
+- Built a reproducible evaluation harness for AI coding agents eliminating flaky runs and non-deterministic LLM-as-a-judge scoring.
+- Implemented a 4-stage deterministic verification pipeline with anti-tampering diff checks (`TAMPER_DETECTED`) and AST syntax validation before code execution.
+- Enforced strict runtime isolation using network-disabled Docker containers (`--network none`), CPU/memory cgroup caps, and `SIGKILL` process-group timeout termination.
+- Added dual-mode execution (`docker` and local process-group isolated fallback) with structured JSON trajectory artifacts and automated GitHub Actions CI.
+
 ---
 
 ## Stack
