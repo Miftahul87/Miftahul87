@@ -225,6 +225,18 @@ reference solution, and a scorer strict enough that a plausible-looking wrong an
 | **Evaluation** | Task and verifier design · reproducible environments · scorer calibration · failure analysis |
 | **Simulation** | OpenFOAM · CFD task design |
 
+
+---
+
+## 📊 GitHub Telemetry & Engineering Activity
+
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Miftahul87&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Miftahul87&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" width="49%" />
+</p>
+
+
 ### Currently learning
 
 Kubernetes · CUDA and GPU kernel profiling · Lean 4 for certificate-based verification · distributed
@@ -232,7 +244,14 @@ data processing at scale
 
 ## Find me
 
-[LinkedIn](https://linkedin.com/in/md-miftahul-hoda-khan-9621b1249) · [GitHub](https://github.com/Miftahul87) · [mdmiftahulhodakhan@gmail.com](mailto:mdmiftahulhodakhan@gmail.com)
+## 📬 Contact & Engagements
 
+- 🤝 **Focus Areas:** AI Evaluation, Benchmark Design, Task Authoring & Agent Reliability
+
+- 🚀 **Platforms:** Mercor, Handshake AI, AI Research & Evaluation
+
+- 💻 **GitHub:** [github.com/Miftahul87](https://github.com/Miftahul87)
+
+- 🔗 **LinkedIn:** [Connect with me](- 🔗 **LinkedIn:** [Md Miftahul Hoda Khan](https://www.linkedin.com/in/md-miftahul-hoda-khan-9621b1249/)
 **B.Tech Noida Institute of Engineering and Technology, Greater Noida, 2026**
  
