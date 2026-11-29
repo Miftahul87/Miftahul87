@@ -245,12 +245,26 @@ data processing at scale
 ## Find me
 
 ## 📬 Contact & Engagements
+- 📧 **Email:** [mdmiftahulhodakhan@gmail.com](mailto:mdmiftahulhodakhan@gmail.com)
 
 - 🤝 **Focus Areas:** AI Evaluation, Benchmark Design, Task Authoring & Agent Reliability
 
 - 🚀 **Platforms:** Mercor, Handshake AI, AI Research & Evaluation
 
 - 💻 **GitHub:** [github.com/Miftahul87](https://github.com/Miftahul87)
+
+
+**Open to collaboration in:**
+
+- AI Evaluation & Benchmark Task Authoring
+
+- AI Agent Reliability & Verification
+
+- Backend Engineering & Python
+
+- STEM Engineering & CFD Evaluation
+
+- Cloud Infrastructure & DevOps
 
 - 🔗 **LinkedIn:** [Connect with me](- 🔗 **LinkedIn:** [Md Miftahul Hoda Khan](https://www.linkedin.com/in/md-miftahul-hoda-khan-9621b1249/)
 **B.Tech Noida Institute of Engineering and Technology, Greater Noida, 2026**
