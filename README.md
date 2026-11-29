@@ -194,6 +194,23 @@ reference solution, and a scorer strict enough that a plausible-looking wrong an
 - Implemented a 4-stage deterministic verification pipeline with anti-tampering diff checks (`TAMPER_DETECTED`) and AST syntax validation before code execution.
 - Enforced strict runtime isolation using network-disabled Docker containers (`--network none`), CPU/memory cgroup caps, and `SIGKILL` process-group timeout termination.
 - Added dual-mode execution (`docker` and local process-group isolated fallback) with structured JSON trajectory artifacts and automated GitHub Actions CI.
+- 
+## 📊 Comprehensive Benchmark Design Matrix
+
+| Benchmark Domain | Environment Type | Primary Failure Modes Tested | Verification Method | Evidence |
+|---|---|---|---|---|
+| Terminal-Bench 2 | Terminal Environment | Incorrect commands, incomplete task execution | Task Outcome Grading | Benchmark Task Authoring |
+| Terminal-Bench 4 | Terminal Environment | Incorrect tool usage, incomplete agent solutions | Agent Output Evaluation | Task Authoring & Grading |
+| STEM Engineering | Engineering Problems | Incorrect physics, invalid assumptions, calculation errors | Reference Solution & Technical Review | Engineering Task Authoring |
+| STEM Computer Science | Programming Tasks | Logical errors, incorrect implementation, incomplete solutions | Worked Solution Review | End-to-End Solution Validation |
+| CFD / OpenFOAM | CFD Simulation Environment | Incorrect simulation setup, inaccurate engineering outputs | Reference Solution & Deterministic Checking | CFD Task Design |
+| LLM Post-Training | Dataset & Prompt Workflow | Poor output quality, prompt-related failures | Failure Case Analysis & Model Behaviour Review | Dataset Refinement |
+| Incident Engineering | Logs, Git & Python Sandbox | Incorrect diagnosis, invalid patches, regression failures | Full Test Suite & Verification Gate | 11/11 Incidents Resolved |
+| LLM Strategy Agent | Synthetic Data & Backtesting | Invalid strategy specifications, adversarial inputs, look-ahead bias | Schema Validation, Holdout Testing & Automated Tests | Evaluation Harness |
+| AI Agent Evaluation Harness | Isolated Docker Runtime | Non-deterministic execution, file tampering, invalid syntax | AST Validation, Diff Checks & Deterministic Grading | 4-Stage Verification |
+| Cloud-Native DevOps | AWS, Docker & Terraform | Infrastructure configuration and deployment failures | GitHub Actions CI/CD & Deployment Workflow | Automated Deployment |
+
+
 
 ---
 
