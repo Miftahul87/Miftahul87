@@ -53,6 +53,51 @@ scorer that decides whether an agent genuinely solved it or merely looked like i
 
 **Domains I have authored in:** data engineering · STEM and engineering · computer science · computational fluid dynamics
 
+## ⚙️ Evaluation Harness Architecture
+
+              ┌──────────────────────────────────────────┐
+              │    PROBLEM DEFINITION & TASK DESIGN      │
+              │  Requirements | Expected Output | Tests  │
+              └────────────────────┬─────────────────────┘
+                                   │
+                                   ▼
+       ┌────────────────────────────────────────────────────────┐
+       │              ISOLATED EXECUTION ENVIRONMENT            │
+       │  • Reproducible Task Setup & Runtime                   │
+       │  • Docker-Based Execution                              │
+       │  • Controlled Environment & Resource Limits            │
+       └────────────────────────────┬───────────────────────────┘
+                                    │
+                         Observation Loop (Tool Execution)
+                                    │
+                                    ▼
+       ┌────────────────────────────────────────────────────────┐
+       │               AUTONOMOUS AGENT WORKFLOW                │
+       │  • Multi-Agent Triage & Investigation                  │
+       │  • Tool Calling & Evidence-Based Debugging             │
+       │  • Execution Logs & Agent Outputs                      │
+       └────────────────────────────┬───────────────────────────┘
+                                    │
+                         Completion Signal (EXIT)
+                                    │
+                                    ▼
+       ┌────────────────────────────────────────────────────────┐
+       │             DETERMINISTIC VERIFICATION ENGINE          │
+       │  • Reference Solution & Automated Tests                │
+       │  • AST Validation & Integrity Checks                   │
+       │  • Hidden Tests & Regression Validation                │
+       └────────────────────────────┬───────────────────────────┘
+                                    │
+                                    ▼
+       ┌────────────────────────────────────────────────────────┐
+       │                EVALUATION & REPORTING                  │
+       │  • Pass / Fail Results                                 │
+       │  • Failure Analysis & Test Coverage                    │
+       │  • Benchmark Performance Metrics                       │
+       └────────────────────────────────────────────────────────┘
+
+
+
 ### What a task package actually contains
 
 The problem statement is the easy part. A task is only usable as an eval when all five pieces hold
