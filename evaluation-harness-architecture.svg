@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500" role="img" aria-labelledby="title desc">
+  <title id="title">Miftahul87 — Evaluation Harness Architecture</title>
+  <desc id="desc">A vertical engineering workflow from task definition through isolated execution, agent execution, deterministic grading, validation, and evaluation reporting.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="8" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#f1f1f1"/>
+    </marker>
+    <style>
+      .bg { fill:#101216; }
+      .heading { fill:#f5f5f5; font:700 38px Arial, Helvetica, sans-serif; }
+      .sub { fill:#aeb6c2; font:20px Arial, Helvetica, sans-serif; letter-spacing:1.4px; }
+      .box { fill:#171b22; stroke:#eeeeee; stroke-width:3; }
+      .box-final { fill:#171b22; stroke:#eeeeee; stroke-width:3; }
+      .num { fill:#aeb6c2; font:700 18px Arial, Helvetica, sans-serif; letter-spacing:2px; }
+      .label { fill:#ffffff; font:700 27px Arial, Helvetica, sans-serif; }
+      .detail { fill:#d5d9df; font:20px Arial, Helvetica, sans-serif; }
+      .arrow { stroke:#f1f1f1; stroke-width:3; fill:none; marker-end:url(#arrow); }
+      .footer { fill:#8993a1; font:17px Arial, Helvetica, sans-serif; }
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="1500"/>
+  <text x="600" y="82" text-anchor="middle" class="heading">EVALUATION HARNESS ARCHITECTURE</text>
+  <text x="600" y="121" text-anchor="middle" class="sub">MIFTAHUL87  /  AI ENGINEERING WORKFLOW</text>
+
+  <rect class="box" x="135" y="170" width="930" height="150" rx="5"/>
+  <text x="180" y="210" class="num">01 / TASK DESIGN</text>
+  <text x="600" y="253" text-anchor="middle" class="label">Problem Definition &amp; Target State</text>
+  <text x="600" y="289" text-anchor="middle" class="detail">Domain specification  •  Clear instructions  •  Expected outcome</text>
+
+  <path class="arrow" d="M600 320 V385"/>
+
+  <rect class="box" x="135" y="390" width="930" height="165" rx="5"/>
+  <text x="180" y="430" class="num">02 / REPRODUCIBLE ENVIRONMENT</text>
+  <text x="600" y="473" text-anchor="middle" class="label">Isolated Task Execution</text>
+  <text x="600" y="511" text-anchor="middle" class="detail">Containerized runtime  •  Docker  •  Deterministic setup</text>
+  <text x="600" y="540" text-anchor="middle" class="detail">Controlled resources  •  Repeatable execution</text>
+
+  <path class="arrow" d="M600 555 V620"/>
+
+  <rect class="box" x="135" y="625" width="930" height="165" rx="5"/>
+  <text x="180" y="665" class="num">03 / AGENT EXECUTION</text>
+  <text x="600" y="708" text-anchor="middle" class="label">Autonomous Agent Workflow</text>
+  <text x="600" y="746" text-anchor="middle" class="detail">Tool calls  •  Terminal interaction  •  Execution trajectory</text>
+  <text x="600" y="775" text-anchor="middle" class="detail">Multi-step reasoning  •  Observable actions</text>
+
+  <path class="arrow" d="M600 790 V855"/>
+
+  <rect class="box" x="135" y="860" width="930" height="165" rx="5"/>
+  <text x="180" y="900" class="num">04 / DETERMINISTIC GRADING</text>
+  <text x="600" y="943" text-anchor="middle" class="label">Verification &amp; Grading Engine</text>
+  <text x="600" y="981" text-anchor="middle" class="detail">Reference solution  •  Automated scorer  •  Hidden tests</text>
+  <text x="600" y="1010" text-anchor="middle" class="detail">Assertions  •  Exit-code checks  •  Integrity checks</text>
+
+  <path class="arrow" d="M600 1025 V1090"/>
+
+  <rect class="box" x="135" y="1095" width="930" height="150" rx="5"/>
+  <text x="180" y="1135" class="num">05 / VALIDATION</text>
+  <text x="600" y="1178" text-anchor="middle" class="label">Validation &amp; Calibration</text>
+  <text x="600" y="1216" text-anchor="middle" class="detail">Reference run  •  No-op check  •  Negative-case validation</text>
+
+  <path class="arrow" d="M600 1245 V1310"/>
+
+  <rect class="box-final" x="135" y="1315" width="930" height="115" rx="5"/>
+  <text x="180" y="1355" class="num">06 / RESULTS</text>
+  <text x="600" y="1395" text-anchor="middle" class="label">Evaluation Report &amp; Failure Analysis</text>
+  <text x="600" y="1420" text-anchor="middle" class="detail">Pass / Fail  •  Logs  •  Metrics</text>
+  <text x="600" y="1472" text-anchor="middle" class="footer">Conceptual overview — implementation details vary by project.</text>
+</svg>
