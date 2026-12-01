@@ -29,9 +29,10 @@
 <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://github.com/Miftahul87?tab=repositories">
-<img src="https://img.shields.io/badge/OPEN_SOURCE-333333?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<a href="https://github.com/BasedHardware/omi/pull/26898">
+  <img
+    src="https://img.shields.io/badge/OPEN_SOURCE-333333?style=for-the-badge&logo=github&logoColor=white"/>
+
 
 </div>
 
