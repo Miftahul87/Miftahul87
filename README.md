@@ -57,47 +57,45 @@ scorer that decides whether an agent genuinely solved it or merely looked like i
 ## ⚙️ Evaluation Harness Architecture
 
               ┌──────────────────────────────────────────┐
-              │    PROBLEM DEFINITION & TASK DESIGN      │
-              │  Requirements | Expected Output | Tests  │
+              │     PROBLEM DEFINITION & TASK DESIGN     │
+              │  Instructions | Sandbox | Hidden Tests   │
               └────────────────────┬─────────────────────┘
                                    │
                                    ▼
        ┌────────────────────────────────────────────────────────┐
-       │              ISOLATED EXECUTION ENVIRONMENT            │
+       │             ISOLATED EXECUTION ENVIRONMENT             │
        │  • Reproducible Task Setup & Runtime                   │
-       │  • Docker-Based Execution                              │
-       │  • Controlled Environment & Resource Limits            │
+       │  • Docker-Based Execution (Network Disabled)           │
+       │  • CPU / Memory Caps & Hard Timeouts                   │
        └────────────────────────────┬───────────────────────────┘
                                     │
-                         Observation Loop (Tool Execution)
+                    Observation Loop (Tool Execution)
                                     │
                                     ▼
        ┌────────────────────────────────────────────────────────┐
-       │               AUTONOMOUS AGENT WORKFLOW                │
-       │  • Multi-Agent Triage & Investigation                  │
-       │  • Tool Calling & Evidence-Based Debugging             │
-       │  • Execution Logs & Agent Outputs                      │
+       │                    AGENT UNDER TEST                    │
+       │  • Any Model or Agent (Harness Is Agent-Agnostic)      │
+       │  • Tool Calls & Candidate Patch                        │
+       │  • Execution Logs & Trajectory                         │
        └────────────────────────────┬───────────────────────────┘
                                     │
-                         Completion Signal (EXIT)
+                        Completion Signal (EXIT)
                                     │
                                     ▼
        ┌────────────────────────────────────────────────────────┐
-       │             DETERMINISTIC VERIFICATION ENGINE          │
-       │  • Reference Solution & Automated Tests                │
-       │  • AST Validation & Integrity Checks                   │
+       │           DETERMINISTIC VERIFICATION ENGINE            │
+       │  • Anti-Tamper Diff Gate & AST Validation              │
        │  • Hidden Tests & Regression Validation                │
+       │  • Calibrated: Reference = Full, No-Op = Zero          │
        └────────────────────────────┬───────────────────────────┘
                                     │
                                     ▼
        ┌────────────────────────────────────────────────────────┐
-       │                EVALUATION & REPORTING                  │
-       │  • Pass / Fail Results                                 │
-       │  • Failure Analysis & Test Coverage                    │
-       │  • Benchmark Performance Metrics                       │
+       │                 EVALUATION & REPORTING                 │
+       │  • Pass / Fail or Continuous Score                     │
+       │  • Failure Analysis (Agent vs Verifier vs Infra)       │
+       │  • JSON Trajectory Artifacts & Benchmark Metrics       │
        └────────────────────────────────────────────────────────┘
-
-
 
 ### What a task package actually contains
 
@@ -152,8 +150,20 @@ reference solution, and a scorer strict enough that a plausible-looking wrong an
 - Evaluated against 11 incidents: 11/11 resolved compared with 0/11 for the single-prompt baseline.
 
 - Average execution: approximately 5 minutes and $0.0079 per task.
+  
+ ### 02 / OWE-Bench Task Prototype
 
-### 02 / Cloud-Native DevOps
+**Benchmark Task Design for AI Agents**
+
+[GitHub Repository](https://github.com/Miftahul87/owe-task-dependency-resolver)
+
+- Prototype task for Mercor's OpenWorldEngineer benchmark, in the Harbor task format.
+- Agents must speed up a slow Python dependency resolver on hidden package graphs.
+- Exact verifier: every solution is checked against all constraints, so wrong answers fail.
+- Continuous scoring across 64 hidden instances; baseline solves 7, reference solves 41.
+- Verifier runs submitted code as an unprivileged user so hidden data cannot be read.
+
+### 03 / Cloud-Native DevOps
 
 **Infrastructure & Deployment Platform**
 
@@ -169,7 +179,7 @@ reference solution, and a scorer strict enough that a plausible-looking wrong an
 
 - Implemented automated build and deployment using GitHub Actions.
 
-### 03 / LLM Strategy Agent
+### 04 / LLM Strategy Agent
 
 **Strategy Generation & Evaluation Harness**
 
@@ -185,7 +195,7 @@ reference solution, and a scorer strict enough that a plausible-looking wrong an
 
 - Built a Numba-based backtesting engine processing 25,000 parameter combinations in under one second.
   
-- ### 04 / Deterministic AI Agent Evaluation Harness
+- ### 05 / Deterministic AI Agent Evaluation Harness
 
 **Sandboxed Benchmark & Verification Engine**
 
@@ -196,20 +206,17 @@ reference solution, and a scorer strict enough that a plausible-looking wrong an
 - Enforced strict runtime isolation using network-disabled Docker containers (`--network none`), CPU/memory cgroup caps, and `SIGKILL` process-group timeout termination.
 - Added dual-mode execution (`docker` and local process-group isolated fallback) with structured JSON trajectory artifacts and automated GitHub Actions CI.
 - 
-## 📊 Comprehensive Benchmark Design Matrix
+## 📊 Benchmark Design Matrix
 
-| Benchmark Domain | Environment Type | Primary Failure Modes Tested | Verification Method | Evidence |
+| Task / Benchmark | Environment | Failure Modes Targeted | Verification Method | Evidence |
 |---|---|---|---|---|
-| Terminal-Bench 2 | Terminal Environment | Incorrect commands, incomplete task execution | Task Outcome Grading | Benchmark Task Authoring |
-| Terminal-Bench 4 | Terminal Environment | Incorrect tool usage, incomplete agent solutions | Agent Output Evaluation | Task Authoring & Grading |
-| STEM Engineering | Engineering Problems | Incorrect physics, invalid assumptions, calculation errors | Reference Solution & Technical Review | Engineering Task Authoring |
-| STEM Computer Science | Programming Tasks | Logical errors, incorrect implementation, incomplete solutions | Worked Solution Review | End-to-End Solution Validation |
-| CFD / OpenFOAM | CFD Simulation Environment | Incorrect simulation setup, inaccurate engineering outputs | Reference Solution & Deterministic Checking | CFD Task Design |
-| LLM Post-Training | Dataset & Prompt Workflow | Poor output quality, prompt-related failures | Failure Case Analysis & Model Behaviour Review | Dataset Refinement |
-| Incident Engineering | Logs, Git & Python Sandbox | Incorrect diagnosis, invalid patches, regression failures | Full Test Suite & Verification Gate | 11/11 Incidents Resolved |
-| LLM Strategy Agent | Synthetic Data & Backtesting | Invalid strategy specifications, adversarial inputs, look-ahead bias | Schema Validation, Holdout Testing & Automated Tests | Evaluation Harness |
-| AI Agent Evaluation Harness | Isolated Docker Runtime | Non-deterministic execution, file tampering, invalid syntax | AST Validation, Diff Checks & Deterministic Grading | 4-Stage Verification |
-| Cloud-Native DevOps | AWS, Docker & Terraform | Infrastructure configuration and deployment failures | GitHub Actions CI/CD & Deployment Workflow | Automated Deployment |
+| [OWE-Bench task prototype](https://github.com/Miftahul87/owe-task-dependency-resolver) | Harbor task, Python container, no network | Timeouts on large graphs, partial or invalid solutions, reading hidden data | Exact constraint check on 64 hidden instances, continuous score | Baseline 7/64, reference 41/64 |
+| [Deterministic Agent Eval Harness](https://github.com/Miftahul87/deterministic-agent-eval-harness) | Network-disabled Docker, CPU and memory caps | Test tampering, runaway loops, invalid syntax | Anti-tamper diff gate, AST check, pytest exit code | Sample tasks with gold patches, CI |
+| [Incident Engineer](https://github.com/Miftahul87/incident-engineer-) | Repo, logs and Python sandbox | Wrong diagnosis, patches that do not apply, regressions, edited test files | Static diff gate plus full test suite | 11/11 resolved vs 0/11 baseline |
+| [LLM Strategy Agent](https://github.com/Miftahul87/llm-strategy-agent) | Synthetic data, fixed seed | Invalid strategy specs, adversarial requests, overfitting to the training window | Schema validation, chronological holdout, automated tests | Reproducible benchmark command |
+| Terminal-Bench 2 and 4 (Handshake AI) | Terminal environment | Incorrect commands, incomplete execution, wrong tool usage | Outcome-based grading of agent output | Client work, not public |
+| STEM Engineering (Handshake AI) | Engineering problems | Incorrect physics, invalid assumptions, calculation errors | Reference solution and technical review | Client work, not public |
+| CFD / OpenFOAM (Alignerr) | CFD simulation | Incorrect simulation setup, inaccurate outputs | Reference solution and deterministic checks | Client work, not public |
 
 
 
