@@ -309,15 +309,19 @@ reference solution, and a scorer strict enough that a plausible-looking wrong an
 ## 📊 Benchmark Design Matrix
 
 | Task / Benchmark | Environment | Failure Modes Targeted | Verification Method | Evidence |
-|---|---|---|---|---|
+|:---|:---|:---|:---|:---|
 | [OWE-Bench task prototype](https://github.com/Miftahul87/owe-task-dependency-resolver) | Harbor task, Python container, no network | Timeouts on large graphs, partial or invalid solutions, reading hidden data | Exact constraint check on 64 hidden instances, continuous score | Baseline 7/64, reference 41/64 |
 | [Deterministic Agent Eval Harness](https://github.com/Miftahul87/deterministic-agent-eval-harness) | Network-disabled Docker, CPU and memory caps | Test tampering, runaway loops, invalid syntax | Anti-tamper diff gate, AST check, pytest exit code | Sample tasks with gold patches, CI |
 | [Incident Engineer](https://github.com/Miftahul87/incident-engineer-) | Repo, logs and Python sandbox | Wrong diagnosis, patches that do not apply, regressions, edited test files | Static diff gate plus full test suite | 11/11 resolved vs 0/11 baseline |
 | [LLM Strategy Agent](https://github.com/Miftahul87/llm-strategy-agent) | Synthetic data, fixed seed | Invalid strategy specs, adversarial requests, overfitting to the training window | Schema validation, chronological holdout, automated tests | Reproducible benchmark command |
+| [cli-agent-bench](https://github.com/Miftahul87/cli-agent-bench) | Temp working directory, bash and GNU coreutils, fixed environment | Plausible but wrong shell: `sort -u` de-dupe, lexical version sort, `awk -F,` on quoted CSV | Filesystem end-state verifier per task | Oracle 60/60, near-miss 0/60, no-op 0/60 |
+| [swe-task-forge](https://github.com/Miftahul87/swe-task-forge) | Repository snapshot, `git apply`, stdlib test runner | Untested fixes, stale test lists, flaky tests, leaked statements, patches that edit tests | 14 validation checks; tests restored from base before scoring | 4 instances valid 14/14, 9 kinds of bad instance rejected |
+| [horizon-bench](https://github.com/Miftahul87/horizon-bench) | Seeded service graph, 4 to 24 services | False "done", invalid actions, breakdown on long plans, services left down | Goal-state check, H50 and retention | 200 episodes per size, scripted reference agents |
+| [rlvr-math-verifiers](https://github.com/Miftahul87/rlvr-math-verifiers) | Pure Python, no dependencies | Near-equal decimals, ambiguous multiple answers, format variation | Exact rational, surd and polynomial equivalence | Equivalence and response case files, unit tests |
+| [toolcall-eval](https://github.com/Miftahul87/toolcall-eval) | Deterministic shop back end, 10 tools | Guessed arguments, extra calls, invented tools, following injected instructions | JSON Schema check per call, final world-state comparison | Scripted agent reports in `results/` |
 | Terminal-Bench 2 and 4 (Handshake AI) | Terminal environment | Incorrect commands, incomplete execution, wrong tool usage | Outcome-based grading of agent output | Client work, not public |
 | STEM Engineering (Handshake AI) | Engineering problems | Incorrect physics, invalid assumptions, calculation errors | Reference solution and technical review | Client work, not public |
 | CFD / OpenFOAM (Alignerr) | CFD simulation | Incorrect simulation setup, inaccurate outputs | Reference solution and deterministic checks | Client work, not public |
-
 
 
 ---
