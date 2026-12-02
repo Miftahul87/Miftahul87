@@ -97,6 +97,107 @@ scorer that decides whether an agent genuinely solved it or merely looked like i
        │  • JSON Trajectory Artifacts & Benchmark Metrics       │
        └────────────────────────────────────────────────────────┘
 
+## 🏆 Flagship Evaluation Suites & Benchmarks
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🖥️ <a href="https://github.com/Miftahul87/cli-agent-bench">cli-agent-bench</a></h3>
+<p align="center"><b>CLI Agent Benchmark Graded by Filesystem End State</b></p>
+
+- **12 Seeded Tasks:** Order-preserving de-dupe, quoted CSV sums, version-aware symlinks, permission fixes, archive exclusions.
+- **Verification:** Every task ships a verifier, an oracle and a plausible near-miss that must fail.
+- **Measured:** Oracle 60/60, near-miss 0/60, no-op 0/60 across 5 seeds.
+
+<p align="center">
+<img src="https://img.shields.io/badge/Tasks-12%20Verified-brightgreen" alt="Tasks">
+<img src="https://img.shields.io/badge/Runs-Deterministic-blue" alt="Runs">
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">🛠️ <a href="https://github.com/Miftahul87/swe-task-forge">swe-task-forge</a></h3>
+<p align="center"><b>SWE-bench Style Task Authoring & Validation</b></p>
+
+- **Build, Validate, Evaluate:** Derives Fail-to-Pass (F2P) and Pass-to-Pass (P2P) lists by running the tests.
+- **14 Checks:** Catches untested fixes, stale test lists, flaky tests, leaked statements and fixes that edit tests.
+- **Verified Instances:** 4 bundled examples (`intervals`, `lru`, `semver`, `csvlite`), all 14/14.
+
+<p align="center">
+<img src="https://img.shields.io/badge/Format-SWE--bench%20Style-orange" alt="Format">
+<img src="https://img.shields.io/badge/F2P%2FP2P-Enforced-brightgreen" alt="F2P/P2P">
+</p>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🧠 <a href="https://github.com/Miftahul87/horizon-bench">horizon-bench</a></h3>
+<p align="center"><b>Long-Horizon Reliability & Failure Analysis</b></p>
+
+- **14 to 81 Step Tasks:** Rolling upgrades of 4 to 24 interdependent services with a hidden dependency graph.
+- **Failure Metrics:** H50, retention, false-done, first invalid step and services left down.
+- **Calibration:** 200 episodes per size with scripted reference agents (oracle, slip, window, random).
+
+<p align="center">
+<img src="https://img.shields.io/badge/Horizon-14--81%20Steps-red" alt="Horizon">
+<img src="https://img.shields.io/badge/Metrics-H50%20%2B%20Retention-purple" alt="Metrics">
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">🧮 <a href="https://github.com/Miftahul87/rlvr-math-verifiers">rlvr-math-verifiers</a></h3>
+<p align="center"><b>RLVR Deterministic Reward Verifiers</b></p>
+
+- **Verifiable Rewards:** Binary reward signals (r ∈ {0.0, 1.0}) for maths answers, stable across runs.
+- **Exact Engine:** Rationals, surds, pi and polynomials with no floating point and no SymPy.
+- **Extraction:** Handles `\boxed{}`, "answer is" lines and GSM8K-style `####` answers.
+
+<p align="center">
+<img src="https://img.shields.io/badge/RLVR-Binary%20Rewards-brightgreen" alt="RLVR">
+<img src="https://img.shields.io/badge/Engine-Exact-blue" alt="Engine">
+</p>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🔧 <a href="https://github.com/Miftahul87/toolcall-eval">toolcall-eval</a></h3>
+<p align="center"><b>Outcome-Graded Function Calling Benchmark</b></p>
+
+- **Schema Compliance:** Every call is checked against the tool's JSON Schema before it runs.
+- **Outcome Grading:** Final world state is compared with a reference solution; any correct route passes.
+- **13 Categories:** Chains, conditionals, retry, abstain, clarify, unsupported tools and injected instructions.
+
+<p align="center">
+<img src="https://img.shields.io/badge/Tools-10%20Schema--Checked-yellow" alt="Tools">
+<img src="https://img.shields.io/badge/JSON%20Schema-Validated-purple" alt="JSON Schema">
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">📊 Results</h3>
+<p align="center"><b>What Has Been Measured So Far</b></p>
+
+- **Reference Agents:** Published numbers come from oracle and scripted agents.
+- **Raw Reports:** Each repository keeps its reports in `results/`.
+- **Next:** Language-model runs are not done yet.
+
+<p align="center">
+<img src="https://img.shields.io/badge/Python-Stdlib%20Only-blue" alt="Python">
+<img src="https://img.shields.io/badge/License-MIT-green" alt="License">
+</p>
+
+</td>
+</tr>
+</table>
+
 ### What a task package actually contains
 
 The problem statement is the easy part. A task is only usable as an eval when all five pieces hold
