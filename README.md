@@ -182,35 +182,34 @@ scorer that decides whether an agent genuinely solved it or merely looked like i
 </td>
 <td width="50%" valign="top">
 
-<h3 align="center">📊 Results</h3>
-<p align="center"><b>What Has Been Measured So Far</b></p>
+<h3 align="center">🚨 <a href="https://github.com/Miftahul87/incident-engineer-">incident-engineer</a></h3>
+<p align="center"><b>Agentic Root-Cause Debugging Workflow</b></p>
 
-- **Reference Agents:** Published numbers come from oracle and scripted agents.
-- **Raw Reports:** Each repository keeps its reports in `results/`.
-- **Next:** Language-model runs are not done yet.
+- **5-Stage Pipeline:** Triage, investigation, minimal patch, diff review, then the full test suite as the final gate.
+- **Measured:** 11 incidents, same cases and verifier: agent 11/11, single-shot baseline 0/11.
+- **Guardrails:** At most 3 fix attempts before a human checkpoint; patches that touch tests are rejected.
 
 <p align="center">
-<img src="https://img.shields.io/badge/Python-Stdlib%20Only-blue" alt="Python">
-<img src="https://img.shields.io/badge/License-MIT-green" alt="License">
+<img src="https://img.shields.io/badge/Incidents-11%20Resolved-brightgreen" alt="Incidents">
+<img src="https://img.shields.io/badge/Models-DeepSeek%20%2B%20Gemini-blue" alt="Models">
 </p>
 
 </td>
 </tr>
+
 </table>
 
 ### What a task package actually contains
 
-The problem statement is the easy part. A task is only usable as an eval when all five pieces hold
-together:
+The problem statement is the easy part. A task is only usable as an eval when all five pieces hold together:
 
 | Piece | Why it decides whether the task is worth anything |
-| --- | --- |
+|:---|:---|
 | **Runnable environment** | Containerised and deterministic. If it drifts between runs, every score it produces is noise. |
 | **Instructions** | Unambiguous about the goal and silent about the method, or you are testing reading comprehension instead of engineering. |
 | **Automated scorer** | Checks the outcome, not the shape of the output. String-matching a solution grades style, not correctness. |
 | **Reference solution** | Proves the task is solvable at all, and sets the ceiling the scorer must award full marks to. |
 | **Validation evidence** | Shows the whole thing behaves: reference scores full, a no-op scores zero, and the gap between them is real. |
-
 ### How I calibrate
 
 A task that every agent passes measures nothing, and one that nothing can pass is usually a broken
