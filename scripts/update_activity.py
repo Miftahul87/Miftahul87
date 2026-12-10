@@ -88,7 +88,8 @@ def render_svg(theme: str, items: list[dict]) -> str:
     merged = sum(state_of(i) == "MERGED" for i in items)
     open_ = sum(state_of(i) == "OPEN" for i in items)
     rate = f"{round(100 * merged / max(1, merged + sum(state_of(i) == 'CLOSED' for i in items)))}%"
-    recent = [i for i in items if state_of(i) == "MERGED"][:3]
+    recent = sorted((i for i in items if state_of(i) == "MERGED"),
+                    key=lambda i: i["pull_request"]["merged_at"], reverse=True)[:3]
 
     w, h = 640, 300
     out = [
