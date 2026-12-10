@@ -2,7 +2,7 @@
 <div align="center">
 
 <h3>AI evaluation · task and verifier authoring · backend engineering</h3>
-<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=38&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=900&lines=%3E+I+build+the+gates+agents+have+to+pass." alt="> I build the gates agents have to pass." />
+<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=38&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=900&lines=%3E+I+build+the+gates+agents+have+to+pass.;%3E+Benchmarks%2C+verifiers+and+tasks+for+AI+agents." alt="> I build the gates agents have to pass. Benchmarks, verifiers and tasks for AI agents." />
 
 
 <br/>
