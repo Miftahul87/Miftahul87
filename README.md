@@ -61,6 +61,7 @@ Domains I have authored in: terminal and DevOps tasks · STEM and engineering ·
 Every stage below is working code in one of my repositories, named in each box.
 
 ```mermaid
+%%{init: {"flowchart": {"wrappingWidth": 520, "nodeSpacing": 30, "rankSpacing": 45}}}%%
 flowchart TD
     A["🧩 <b>Task design</b><br/>instructions · sandbox · hidden tests<br/><i>owe-task-dependency-resolver · cli-agent-bench</i>"]
     B["🔒 <b>Isolated execution</b><br/>Docker with --network none · CPU and memory caps · hard timeouts<br/><i>deterministic-agent-eval-harness</i>"]
