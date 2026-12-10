@@ -11,6 +11,7 @@ Uses only the standard library. Set GITHUB_TOKEN for a higher rate limit.
 
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 import re
@@ -192,9 +193,19 @@ def main() -> int:
     items = fetch_prs()
     repos = group(items)
     ASSETS.mkdir(exist_ok=True)
+    versions = {}
     for theme in THEMES:
-        (ASSETS / f"activity-{theme}.svg").write_text(render_svg(theme, items), encoding="utf-8")
+        svg = render_svg(theme, items)
+        (ASSETS / f"activity-{theme}.svg").write_text(svg, encoding="utf-8")
+        versions[theme] = hashlib.sha1(svg.encode("utf-8")).hexdigest()[:10]
     text = README.read_text(encoding="utf-8")
+    # A new query string per card version stops browsers and the CDN serving an old card.
+    for theme, version in versions.items():
+        text = re.sub(
+            rf"(assets/activity-{theme}\.svg)(\?v=[0-9a-f]+)?",
+            lambda m, v=version: f"{m.group(1)}?v={v}",
+            text,
+        )
     block = render_md(items, repos)
     if START in text and END in text:
         text = re.sub(re.escape(START) + r".*?" + re.escape(END), lambda _: block, text, flags=re.S)
