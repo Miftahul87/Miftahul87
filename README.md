@@ -1,4 +1,4 @@
-<h1 align="center">Md Miftahul Hoda Khan </h1>
+<h1 align="center">Md Miftahul Hoda Khan</h1>
 <div align="center">
 
 <h3>AI evaluation · task and verifier authoring · backend engineering</h3>
@@ -7,16 +7,9 @@
 
 <br/>
 
-
-
-<br/><br/>
-
 <p>
-<p>
-  I convert complex technical challenges into reproducible evaluation tasks: the runtime<br/>
-  sandbox, the gold patch, and the deterministic verifier across data engineering, STEM, and CFD.
-</p>
-
+  I turn hard technical problems into reproducible evaluation tasks: the runtime sandbox,<br/>
+  the reference solution and the deterministic verifier, across software, physics, STEM and CFD.
 </p>
 
 <br/>
@@ -220,6 +213,7 @@ The problem statement is the easy part. A task is only usable as an eval when al
 | **Automated scorer** | Checks the outcome, not the shape of the output. String-matching a solution grades style, not correctness. |
 | **Reference solution** | Proves the task is solvable at all, and sets the ceiling the scorer must award full marks to. |
 | **Validation evidence** | Shows the whole thing behaves: reference scores full, a no-op scores zero, and the gap between them is real. |
+
 ### How I calibrate
 
 A task that every agent passes measures nothing, and one that nothing can pass is usually a broken
@@ -234,9 +228,6 @@ verifier rather than a hard problem. So the first job after building is to attac
 - **Failure analysis separates causes.** When an agent fails, the question is whether it reasoned
   badly, whether the verifier is wrong, or whether the infrastructure broke. Grading agent output at
   Handshake is mostly this: reading trajectories and telling those three apart.
-
-The part that matters is not the problem statement. It is the environment that runs reproducibly, the
-reference solution, and a scorer strict enough that a plausible-looking wrong answer still fails.
 
 ## 📡 Live activity
 
@@ -300,7 +291,7 @@ reference solution, and a scorer strict enough that a plausible-looking wrong an
 
 - Average execution: approximately 5 minutes and $0.0079 per task.
   
- ### 02 / OWE-Bench Task Prototype
+### 02 / OWE-Bench Task Prototype
 
 **Benchmark Task Design for AI Agents**
 
@@ -354,7 +345,7 @@ reference solution, and a scorer strict enough that a plausible-looking wrong an
 - Implemented a 4-stage deterministic verification pipeline with anti-tampering diff checks (`TAMPER_DETECTED`) and AST syntax validation before code execution.
 - Enforced strict runtime isolation using network-disabled Docker containers (`--network none`), CPU/memory cgroup caps, and `SIGKILL` process-group timeout termination.
 - Added dual-mode execution (`docker` and local process-group isolated fallback) with structured JSON trajectory artifacts and automated GitHub Actions CI.
-- 
+
 ## 📊 Benchmark Design Matrix
 
 | Task / Benchmark | Environment | Failure Modes Targeted | Verification Method | Evidence |
@@ -371,6 +362,7 @@ reference solution, and a scorer strict enough that a plausible-looking wrong an
 | Terminal-Bench 2 and 4 (Handshake AI) | Terminal environment | Incorrect commands, incomplete execution, wrong tool usage | Outcome-based grading of agent output | Client work, not public |
 | STEM Engineering (Handshake AI) | Engineering problems | Incorrect physics, invalid assumptions, calculation errors | Reference solution and technical review | Client work, not public |
 | CFD / OpenFOAM (Alignerr) | CFD simulation | Incorrect simulation setup, inaccurate outputs | Reference solution and deterministic checks | Client work, not public |
+| Physics tasks (AfterQuery Experts) | Python code template, self-contained statement | Wrong model or approximation, missed regime, numeric shortcuts | Reference solution, full derivation, numeric tests with tight tolerances | Client work, not public |
 
 
 ---
@@ -395,28 +387,20 @@ Kubernetes · CUDA and GPU kernel profiling · Lean 4 for certificate-based veri
 data processing at scale
 
 ## 📬 Contact & Engagements
+
 - 📧 **Email:** [mdmiftahulhodakhan@gmail.com](mailto:mdmiftahulhodakhan@gmail.com)
-
-- 🤝 **Focus Areas:** AI Evaluation, Benchmark Design, Task Authoring & Agent Reliability
-
-- 🚀 **Platforms:** AfterQuery, Handshake AI, AI Research & Evaluation
-
-- 💻 **GitHub:** [github.com/Miftahul87](https://github.com/Miftahul87)
-
+- 🔗 **LinkedIn:** [Md Miftahul Hoda Khan](https://www.linkedin.com/in/md-miftahul-hoda-khan-9621b1249/)
+- 🤝 **Focus areas:** AI evaluation, benchmark design, task authoring and agent reliability
+- 🚀 **Platforms:** AfterQuery Experts · Handshake AI · Alignerr · Chegg · Ethara AI
 
 **Open to collaboration in:**
 
-- AI Evaluation & Benchmark Task Authoring
+- AI evaluation and benchmark task authoring
+- AI agent reliability and verification
+- Backend engineering and Python
+- STEM engineering and CFD evaluation
+- Cloud infrastructure and DevOps
 
-- AI Agent Reliability & Verification
+## 🎓 Education
 
-- Backend Engineering & Python
-
-- STEM Engineering & CFD Evaluation
-
-- Cloud Infrastructure & DevOps
-
-- 🔗 **LinkedIn:** [Md Miftahul Hoda Khan](https://www.linkedin.com/in/md-miftahul-hoda-khan-9621b1249/)
-
-**B.Tech Noida Institute of Engineering and Technology, Greater Noida, 2026**
- 
+**B.Tech**, Noida Institute of Engineering and Technology, Greater Noida, 2026
