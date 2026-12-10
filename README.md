@@ -48,9 +48,8 @@ My day job is adversarial: take a domain problem, turn it into an executable tas
 | Where | Area | What I do |
 |---|---|---|
 | AfterQuery Experts · Phase Two (current) | Physics: statistical mechanics & thermodynamics | Author self-contained physics problems that frontier models fail. Each task ships a statement, a code template, a reference solution, a full derivation and numeric tests with tight tolerances, and has to pass automated difficulty checks and expert review. |
-| Handshake AI | Terminal-Bench 2 | Benchmark task development: authoring tasks that evaluate AI agents working in terminal environments. |
-| Handshake AI | Terminal-Bench 4 | Task authoring and grading of agent output. |
-| Handshake AI | STEM (engineering) | Engineering-domain tasks where the correct answer has to come from the underlying physics, not from pattern-matching the prompt. |
+| Handshake AI | Frontier model evaluation (STEM) | Write research-level engineering problems for testing frontier models. Every problem comes with a complete step-by-step derivation, one numerical final answer and a Python script that reproduces it, so the answer has to come from the physics, not from pattern-matching the prompt. |
+| Handshake AI | Terminal agent benchmarks (Terminal-Bench 2 & 4) | Build tasks for agents that work inside a terminal, grade what the agents produce, and go through their trajectories to see where a run went wrong. |
 | Chegg | STEM (computer science) | Subject matter expert: writing and reviewing worked solutions that must be correct end to end, not just plausible. |
 | Alignerr | CFD | Task design on OpenFOAM, turning simulation problems into checkable engineering tasks. |
 | Ethara AI · onsite | LLM post-training | Cleaned and improved post-training datasets, wrote and tested prompts, and traced where model answers went wrong. |
