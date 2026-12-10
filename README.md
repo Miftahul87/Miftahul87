@@ -188,32 +188,26 @@ flowchart TD
 
 </table>
 
-### What a task package actually contains
+### What goes into one of my tasks
 
-The problem statement is the easy part. A task is only usable as an eval when all five pieces hold together:
+Writing the prompt is quick. Making the task trustworthy is where the time goes. Every task I ship has these five parts, and each one is checked rather than assumed:
 
-| Piece | Why it decides whether the task is worth anything |
-|:---|:---|
-| **Runnable environment** | Containerised and deterministic. If it drifts between runs, every score it produces is noise. |
-| **Instructions** | Unambiguous about the goal and silent about the method, or you are testing reading comprehension instead of engineering. |
-| **Automated scorer** | Checks the outcome, not the shape of the output. String-matching a solution grades style, not correctness. |
-| **Reference solution** | Proves the task is solvable at all, and sets the ceiling the scorer must award full marks to. |
-| **Validation evidence** | Shows the whole thing behaves: reference scores full, a no-op scores zero, and the gap between them is real. |
+| Part | What it has to guarantee | Where you can see it |
+|:---|:---|:---|
+| **Sandbox** | The same result on every run: no network, pinned setup, fixed seeds. If the sandbox drifts, the scores mean nothing. | `deterministic-agent-eval-harness` runs each patch in a fresh container with `--network none` |
+| **Instruction** | States exactly what "done" means and says nothing about how to get there, so the agent is tested on the work, not on guessing the spec. | `owe-task-dependency-resolver` |
+| **Grader** | Inspects the end state (files, exit codes, satisfied constraints), never the wording of the answer. | `cli-agent-bench` grades the filesystem the agent leaves behind, not the commands it typed |
+| **Reference solution** | Shows the task can be solved inside its limits, so a full score is actually reachable. | The OWE task's reference solves all 64 hidden graphs within the CPU budget |
+| **Proof it works** | Reference gets full marks, a no-op gets zero, a near-miss fails. Without this the other four are a guess. | `cli-agent-bench`: oracle 60/60, near-miss 0/60, no-op 0/60 |
 
-### How I calibrate
+### How I try to break my own tasks
 
-A task that every agent passes measures nothing, and one that nothing can pass is usually a broken
-verifier rather than a hard problem. So the first job after building is to attack my own task:
+Before a task goes out, I attack it the way a lazy or lucky agent would:
 
-- **Both ends pinned.** The reference solution must score full marks and a do-nothing attempt must
-  score zero. If the no-op scores above zero, the scorer is reading something it should not.
-- **Near-misses must fail.** A plausible, confidently-wrong answer is the case that matters. If it
-  passes, the scorer is checking appearance rather than outcome.
-- **Hidden cases stay hidden.** Grading assets and expected outputs live outside the environment the
-  agent can see. An agent that can read the answer key is not being evaluated.
-- **Failure analysis separates causes.** When an agent fails, the question is whether it reasoned
-  badly, whether the verifier is wrong, or whether the infrastructure broke. Grading agent output at
-  Handshake is mostly this: reading trajectories and telling those three apart.
+- **Pin both ends.** The reference must score 1 and an empty attempt must score 0. A no-op above zero means the grader is rewarding something other than the result.
+- **Feed it near-misses.** I write the wrong answer that looks right, and it has to fail. If it passes, the grader is checking appearance.
+- **Keep the answers out of reach.** Hidden cases and expected outputs live in the verifier, not anywhere the agent can read. In the OWE task the agent gets a local evaluator with a different seed from the hidden suite.
+- **Sort every failure.** When a run fails, I decide whether the agent got it wrong, the grader got it wrong, or the infrastructure broke. Most of my grading work at Handshake is reading trajectories to make exactly that call.
 
 ## 📡 Live activity
 
