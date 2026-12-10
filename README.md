@@ -229,7 +229,8 @@ verifier rather than a hard problem. So the first job after building is to attac
   Handshake is mostly this: reading trajectories and telling those three apart.
 
 The part that matters is not the problem statement. It is the environment that runs reproducibly, the
-reference solution, and a scorer strict enough that a plausible-looking wrong answer still fails.-
+reference solution, and a scorer strict enough that a plausible-looking wrong answer still fails.
+
 ## 📡 Live activity
 
 <p align="center">
@@ -242,14 +243,15 @@ reference solution, and a scorer strict enough that a plausible-looking wrong an
 
 <!-- activity:start -->
 
-**17 pull requests** to repositories I don't own · **3 merged** · 12 open
+**17 pull requests** to repositories I don't own · **4 merged** · 11 open
 
 <details open>
-<summary><b><a href="https://github.com/BasedHardware/omi">BasedHardware/omi</a></b> · 17 PRs · 3 merged</summary>
+<summary><b><a href="https://github.com/BasedHardware/omi">BasedHardware/omi</a></b> · 17 PRs · 4 merged</summary>
 
 | | Pull request |
 |---|---|
 | 🟣 merged | [#27896 fix(cli): send naive from-segments timestamps as UTC](https://github.com/BasedHardware/omi/pull/27896) |
+| 🟣 merged | [#27891 fix(google-calendar): reject inverted event time range with 400 instead of 500](https://github.com/BasedHardware/omi/pull/27891) |
 | 🟣 merged | [#27890 fix(developer-api): fall back to title for blank goal desired_outcome](https://github.com/BasedHardware/omi/pull/27890) |
 | 🟣 merged | [#27889 fix(users): validate daily summary hour before persisting other settings](https://github.com/BasedHardware/omi/pull/27889) |
 | 🟢 open | [#27985 fix(cli): reject a past --finished-at sent without --started-at](https://github.com/BasedHardware/omi/pull/27985) |
@@ -259,18 +261,17 @@ reference solution, and a scorer strict enough that a plausible-looking wrong an
 | 🟢 open | [#27981 fix(email): non-ASCII unsubscribe token returns 400 instead of 500](https://github.com/BasedHardware/omi/pull/27981) |
 | 🟢 open | [#27895 fix(cli): keep auth login prompts off stdout in --json mode](https://github.com/BasedHardware/omi/pull/27895) |
 | 🟢 open | [#27892 fix(chat): 404 generate-title for an unknown session before calling the LLM](https://github.com/BasedHardware/omi/pull/27892) |
-| 🟢 open | [#27891 fix(google-calendar): reject inverted event time range with 400 instead of 500](https://github.com/BasedHardware/omi/pull/27891) |
 | 🟢 open | [#27887 fix(mcp): reject non-string date and timestamp arguments with -32602](https://github.com/BasedHardware/omi/pull/27887) |
 | | [and 5 more →](https://github.com/BasedHardware/omi/pulls?q=is%3Apr+author%3AMiftahul87) |
 
 </details>
 
-<sub>Auto-updated from the GitHub API · last run 10 Dec 2026, 06:44 UTC</sub>
+<sub>Auto-updated from the GitHub API · last run 10 Dec 2026, 07:08 UTC</sub>
 
 <!-- activity:end -->
 
 
-<!-- activity:end -->
+
 
 ---
 
