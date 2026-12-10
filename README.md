@@ -412,7 +412,7 @@ data processing at scale
 
 - 🤝 **Focus Areas:** AI Evaluation, Benchmark Design, Task Authoring & Agent Reliability
 
-- 🚀 **Platforms:** Mercor, Handshake AI, AI Research & Evaluation
+- 🚀 **Platforms:** AfterQuery, Handshake AI, AI Research & Evaluation
 
 - 💻 **GitHub:** [github.com/Miftahul87](https://github.com/Miftahul87)
 
