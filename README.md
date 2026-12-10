@@ -106,16 +106,16 @@ Domains I have authored in: terminal and DevOps tasks · STEM and engineering ·
 <tr>
 <td width="50%" valign="top">
 
-<h3 align="center">🖥️ <a href="https://github.com/Miftahul87/cli-agent-bench">cli-agent-bench</a></h3>
-<p align="center"><b>CLI Agent Benchmark Graded by Filesystem End State</b></p>
+<h3 align="center">🧩 <a href="https://github.com/Miftahul87/owe-task-dependency-resolver">owe-task-dependency-resolver</a></h3>
+<p align="center"><b>OpenWorldEngineer (OWE-Bench) v2 Task Prototype</b></p>
 
-- **12 Seeded Tasks:** Order-preserving de-dupe, quoted CSV sums, version-aware symlinks, permission fixes, archive exclusions.
-- **Verification:** Every task ships a verifier, an oracle and a plausible near-miss that must fail.
-- **Measured:** Oracle 60/60, near-miss 0/60, no-op 0/60 across 5 seeds.
+- **Harbor Task Layout:** Instruction, agent environment, verifier image, reference solution and metadata, as in the published OWE tasks.
+- **Hidden Grading:** 64 hidden package graphs across eight sizes, each solution checked exactly against every constraint.
+- **Measured:** Baseline 7/64, reference 41/64, with headroom left above the reference.
 
 <p align="center">
-<img src="https://img.shields.io/badge/Tasks-12%20Verified-brightgreen" alt="Tasks">
-<img src="https://img.shields.io/badge/Runs-Deterministic-blue" alt="Runs">
+<img src="https://img.shields.io/badge/Format-Harbor-orange" alt="Format">
+<img src="https://img.shields.io/badge/Hidden%20Cases-64-blue" alt="Hidden cases">
 </p>
 
 </td>
@@ -138,6 +138,21 @@ Domains I have authored in: terminal and DevOps tasks · STEM and engineering ·
 <tr>
 <td width="50%" valign="top">
 
+<h3 align="center">🖥️ <a href="https://github.com/Miftahul87/cli-agent-bench">cli-agent-bench</a></h3>
+<p align="center"><b>CLI Agent Benchmark Graded by Filesystem End State</b></p>
+
+- **12 Seeded Tasks:** Order-preserving de-dupe, quoted CSV sums, version-aware symlinks, permission fixes, archive exclusions.
+- **Verification:** Every task ships a verifier, an oracle and a plausible near-miss that must fail.
+- **Measured:** Oracle 60/60, near-miss 0/60, no-op 0/60 across 5 seeds.
+
+<p align="center">
+<img src="https://img.shields.io/badge/Tasks-12%20Verified-brightgreen" alt="Tasks">
+<img src="https://img.shields.io/badge/Runs-Deterministic-blue" alt="Runs">
+</p>
+
+</td>
+<td width="50%" valign="top">
+
 <h3 align="center">🧠 <a href="https://github.com/Miftahul87/horizon-bench">horizon-bench</a></h3>
 <p align="center"><b>Long-Horizon Reliability & Failure Analysis</b></p>
 
@@ -151,6 +166,8 @@ Domains I have authored in: terminal and DevOps tasks · STEM and engineering ·
 </p>
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <h3 align="center">🧮 <a href="https://github.com/Miftahul87/rlvr-math-verifiers">rlvr-math-verifiers</a></h3>
@@ -166,8 +183,6 @@ Domains I have authored in: terminal and DevOps tasks · STEM and engineering ·
 </p>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <h3 align="center">🔧 <a href="https://github.com/Miftahul87/toolcall-eval">toolcall-eval</a></h3>
@@ -180,21 +195,6 @@ Domains I have authored in: terminal and DevOps tasks · STEM and engineering ·
 <p align="center">
 <img src="https://img.shields.io/badge/Tools-10%20Schema--Checked-yellow" alt="Tools">
 <img src="https://img.shields.io/badge/JSON%20Schema-Validated-purple" alt="JSON Schema">
-</p>
-
-</td>
-<td width="50%" valign="top">
-
-<h3 align="center">🚨 <a href="https://github.com/Miftahul87/incident-engineer-">incident-engineer</a></h3>
-<p align="center"><b>Agentic Root-Cause Debugging Workflow</b></p>
-
-- **5-Stage Pipeline:** Triage, investigation, minimal patch, diff review, then the full test suite as the final gate.
-- **Measured:** 11 incidents, same cases and verifier: agent 11/11, single-shot baseline 0/11.
-- **Guardrails:** At most 3 fix attempts before a human checkpoint; patches that touch tests are rejected.
-
-<p align="center">
-<img src="https://img.shields.io/badge/Incidents-11%20Resolved-brightgreen" alt="Incidents">
-<img src="https://img.shields.io/badge/Models-DeepSeek%20%2B%20Gemini-blue" alt="Models">
 </p>
 
 </td>
@@ -279,7 +279,7 @@ verifier rather than a hard problem. So the first job after building is to attac
 
 **Agentic Root-Cause Debugging**
 
-[GitHub Repository](https://github.com/Miftahul87/incident-engineer-)
+[GitHub Repository](https://github.com/Miftahul87/incident-engineer)
 
 - Built a two-agent debugging system with a triage agent and an investigator agent.
 
@@ -291,23 +291,11 @@ verifier rather than a hard problem. So the first job after building is to attac
 
 - Average execution: approximately 5 minutes and $0.0079 per task.
   
-### 02 / OWE-Bench Task Prototype
-
-**Benchmark Task Design for AI Agents**
-
-[GitHub Repository](https://github.com/Miftahul87/owe-task-dependency-resolver)
-
-- Prototype task for Mercor's OpenWorldEngineer benchmark, in the Harbor task format.
-- Agents must speed up a slow Python dependency resolver on hidden package graphs.
-- Exact verifier: every solution is checked against all constraints, so wrong answers fail.
-- Continuous scoring across 64 hidden instances; baseline solves 7, reference solves 41.
-- Verifier runs submitted code as an unprivileged user so hidden data cannot be read.
-
-### 03 / Cloud-Native DevOps
+### 02 / Cloud-Native DevOps
 
 **Infrastructure & Deployment Platform**
 
-[GitHub Repository](https://github.com/Miftahul87/cloud-native-devops-)
+[GitHub Repository](https://github.com/Miftahul87/cloud-native-devops)
 
 - Provisioned AWS infrastructure using Terraform.
 
@@ -319,7 +307,7 @@ verifier rather than a hard problem. So the first job after building is to attac
 
 - Implemented automated build and deployment using GitHub Actions.
 
-### 04 / LLM Strategy Agent
+### 03 / LLM Strategy Agent
 
 **Strategy Generation & Evaluation Harness**
 
@@ -335,7 +323,7 @@ verifier rather than a hard problem. So the first job after building is to attac
 
 - Built a Numba-based backtesting engine processing 25,000 parameter combinations in under one second.
   
-### 05 / Deterministic AI Agent Evaluation Harness
+### 04 / Deterministic AI Agent Evaluation Harness
 
 **Sandboxed Benchmark & Verification Engine**
 
@@ -352,7 +340,7 @@ verifier rather than a hard problem. So the first job after building is to attac
 |:---|:---|:---|:---|:---|
 | [OWE-Bench task prototype](https://github.com/Miftahul87/owe-task-dependency-resolver) | Harbor task, Python container, no network | Timeouts on large graphs, partial or invalid solutions, reading hidden data | Exact constraint check on 64 hidden instances, continuous score | Baseline 7/64, reference 41/64 |
 | [Deterministic Agent Eval Harness](https://github.com/Miftahul87/deterministic-agent-eval-harness) | Network-disabled Docker, CPU and memory caps | Test tampering, runaway loops, invalid syntax | Anti-tamper diff gate, AST check, pytest exit code | Sample tasks with gold patches, CI |
-| [Incident Engineer](https://github.com/Miftahul87/incident-engineer-) | Repo, logs and Python sandbox | Wrong diagnosis, patches that do not apply, regressions, edited test files | Static diff gate plus full test suite | 11/11 resolved vs 0/11 baseline |
+| [Incident Engineer](https://github.com/Miftahul87/incident-engineer) | Repo, logs and Python sandbox | Wrong diagnosis, patches that do not apply, regressions, edited test files | Static diff gate plus full test suite | 11/11 resolved vs 0/11 baseline |
 | [LLM Strategy Agent](https://github.com/Miftahul87/llm-strategy-agent) | Synthetic data, fixed seed | Invalid strategy specs, adversarial requests, overfitting to the training window | Schema validation, chronological holdout, automated tests | Reproducible benchmark command |
 | [cli-agent-bench](https://github.com/Miftahul87/cli-agent-bench) | Temp working directory, bash and GNU coreutils, fixed environment | Plausible but wrong shell: `sort -u` de-dupe, lexical version sort, `awk -F,` on quoted CSV | Filesystem end-state verifier per task | Oracle 60/60, near-miss 0/60, no-op 0/60 |
 | [swe-task-forge](https://github.com/Miftahul87/swe-task-forge) | Repository snapshot, `git apply`, stdlib test runner | Untested fixes, stale test lists, flaky tests, leaked statements, patches that edit tests | 14 validation checks; tests restored from base before scoring | 4 instances valid 14/14, 9 kinds of bad instance rejected |
