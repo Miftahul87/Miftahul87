@@ -3,7 +3,7 @@
 
 Pulls every pull request the user opened on repositories they do not own,
 then writes:
-  * assets/activity-dark.svg / assets/activity-light.svg  (stat card)
+  * assets/activity-dark-<hash>.svg / assets/activity-light-<hash>.svg  (stat card)
   * the block between <!-- activity:start --> and <!-- activity:end --> in README.md
 
 Uses only the standard library. Set GITHUB_TOKEN for a higher rate limit.
@@ -193,19 +193,20 @@ def main() -> int:
     items = fetch_prs()
     repos = group(items)
     ASSETS.mkdir(exist_ok=True)
-    versions = {}
+    # Each card version gets its own file name: the raw CDN ignores query strings,
+    # so a fixed name can keep serving an old card long after it changed.
+    names = {}
     for theme in THEMES:
         svg = render_svg(theme, items)
-        (ASSETS / f"activity-{theme}.svg").write_text(svg, encoding="utf-8")
-        versions[theme] = hashlib.sha1(svg.encode("utf-8")).hexdigest()[:10]
+        version = hashlib.sha1(svg.encode("utf-8")).hexdigest()[:10]
+        names[theme] = f"activity-{theme}-{version}.svg"
+        for old in ASSETS.glob(f"activity-{theme}*.svg"):
+            if old.name != names[theme]:
+                old.unlink()
+        (ASSETS / names[theme]).write_text(svg, encoding="utf-8")
     text = README.read_text(encoding="utf-8")
-    # A new query string per card version stops browsers and the CDN serving an old card.
-    for theme, version in versions.items():
-        text = re.sub(
-            rf"(assets/activity-{theme}\.svg)(\?v=[0-9a-f]+)?",
-            lambda m, v=version: f"{m.group(1)}?v={v}",
-            text,
-        )
+    for theme, name in names.items():
+        text = re.sub(rf"assets/activity-{theme}[^\s\"']*\.svg(\?v=[0-9a-f]+)?", f"assets/{name}", text)
     block = render_md(items, repos)
     if START in text and END in text:
         text = re.sub(re.escape(START) + r".*?" + re.escape(END), lambda _: block, text, flags=re.S)
