@@ -29,10 +29,9 @@
 <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://github.com/BasedHardware/omi/pull/26898">
-  <img
-    src="https://img.shields.io/badge/OPEN_SOURCE-333333?style=for-the-badge&logo=github&logoColor=white"/>
-
+<a href="https://github.com/search?q=is%3Apr+author%3AMiftahul87+-user%3AMiftahul87&type=pullrequests">
+<img src="https://img.shields.io/badge/OPEN_SOURCE-333333?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </div>
 
