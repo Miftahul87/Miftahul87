@@ -58,46 +58,32 @@ Domains I have authored in: terminal and DevOps tasks · STEM and engineering ·
 
 ## ⚙️ Evaluation Harness Architecture
 
-              ┌──────────────────────────────────────────┐
-              │     PROBLEM DEFINITION & TASK DESIGN     │
-              │  Instructions | Sandbox | Hidden Tests   │
-              └────────────────────┬─────────────────────┘
-                                   │
-                                   ▼
-       ┌────────────────────────────────────────────────────────┐
-       │             ISOLATED EXECUTION ENVIRONMENT             │
-       │  • Reproducible Task Setup & Runtime                   │
-       │  • Docker-Based Execution (Network Disabled)           │
-       │  • CPU / Memory Caps & Hard Timeouts                   │
-       └────────────────────────────┬───────────────────────────┘
-                                    │
-                    Observation Loop (Tool Execution)
-                                    │
-                                    ▼
-       ┌────────────────────────────────────────────────────────┐
-       │                    AGENT UNDER TEST                    │
-       │  • Any Model or Agent (Harness Is Agent-Agnostic)      │
-       │  • Tool Calls & Candidate Patch                        │
-       │  • Execution Logs & Trajectory                         │
-       └────────────────────────────┬───────────────────────────┘
-                                    │
-                        Completion Signal (EXIT)
-                                    │
-                                    ▼
-       ┌────────────────────────────────────────────────────────┐
-       │           DETERMINISTIC VERIFICATION ENGINE            │
-       │  • Anti-Tamper Diff Gate & AST Validation              │
-       │  • Hidden Tests & Regression Validation                │
-       │  • Calibrated: Reference = Full, No-Op = Zero          │
-       └────────────────────────────┬───────────────────────────┘
-                                    │
-                                    ▼
-       ┌────────────────────────────────────────────────────────┐
-       │                 EVALUATION & REPORTING                 │
-       │  • Pass / Fail or Continuous Score                     │
-       │  • Failure Analysis (Agent vs Verifier vs Infra)       │
-       │  • JSON Trajectory Artifacts & Benchmark Metrics       │
-       └────────────────────────────────────────────────────────┘
+Every stage below is working code in one of my repositories, named in each box.
+
+```mermaid
+flowchart TD
+    A["🧩 <b>Task design</b><br/>instructions · sandbox · hidden tests<br/><i>owe-task-dependency-resolver · cli-agent-bench</i>"]
+    B["🔒 <b>Isolated execution</b><br/>Docker with --network none · CPU and memory caps · hard timeouts<br/><i>deterministic-agent-eval-harness</i>"]
+    C["🤖 <b>Agent under test</b><br/>any model or agent · tool calls · candidate patch · trajectory<br/><i>horizon-bench · toolcall-eval</i>"]
+    D["⚖️ <b>Deterministic verification</b><br/>anti-tamper diff gate · AST check · hidden and regression tests<br/>calibrated: reference scores 1, no-op scores 0<br/><i>deterministic-agent-eval-harness · swe-task-forge · cli-agent-bench</i>"]
+    E["📊 <b>Scoring and reporting</b><br/>pass/fail or partial credit · JSON artifacts<br/>failure class: agent vs verifier vs infra"]
+
+    A --> B
+    B <-->|"observation ⇄ action"| C
+    C -->|"done"| D
+    D --> E
+
+    classDef design fill:#2d1b4e,stroke:#a371f7,stroke-width:2px,color:#f0f6fc
+    classDef sandbox fill:#0b2e2a,stroke:#2dd4bf,stroke-width:2px,color:#f0f6fc
+    classDef agent fill:#1c2b4a,stroke:#58a6ff,stroke-width:2px,color:#f0f6fc
+    classDef verify fill:#3b2300,stroke:#f0883e,stroke-width:2px,color:#f0f6fc
+    classDef report fill:#0f2d1a,stroke:#3fb950,stroke-width:2px,color:#f0f6fc
+    class A design
+    class B sandbox
+    class C agent
+    class D verify
+    class E report
+```
 
 ## 🏆 Flagship Evaluation Suites & Benchmarks
 
