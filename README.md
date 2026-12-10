@@ -66,7 +66,7 @@ flowchart TD
     A["🧩 <b>Task design</b><br/>every task ships an oracle that must pass and a near-miss that must fail<br/>64 hidden package graphs across 8 sizes, never shown to the agent<br/><i>cli-agent-bench · owe-task-dependency-resolver</i>"]
     B["🔒 <b>Isolated execution</b><br/>throwaway container: --network none, --cpus and --memory caps<br/>CPU-time budget scaled to the grading machine's measured speed<br/><i>deterministic-agent-eval-harness · owe-task-dependency-resolver</i>"]
     C["🤖 <b>Agent under test</b><br/>any agent, one JSON observation and one action per line<br/>14 to 81 step tasks · 10 tools, 2 of them never needed<br/><i>horizon-bench · toolcall-eval</i>"]
-    D["⚖️ <b>Deterministic verification</b><br/>patch touches tests/ → TAMPER_DETECTED · ast.parse before any test runs<br/>F2P / P2P derived by running the tests, 14 checks per instance<br/><i>deterministic-agent-eval-harness · swe-task-forge</i>"]
+    D["⚖️ <b>Deterministic verification</b><br/>patch touches tests/ → TAMPER_DETECTED · ast.parse before tests run<br/>F2P / P2P derived by running the tests, 14 checks per instance<br/><i>deterministic-agent-eval-harness · swe-task-forge</i>"]
     E["📊 <b>Scoring and reporting</b><br/>calibrated: oracle 60/60, no-op 0/60 · Harbor oracle 1.0, nop 0.0<br/>H50 · retention · false-done · partial credit above a 9/64 baseline<br/>INFRA_ERROR kept apart from agent failures<br/><i>cli-agent-bench · horizon-bench · owe-task-dependency-resolver</i>"]
 
     A --> B
