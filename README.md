@@ -111,7 +111,7 @@ Domains I have authored in: terminal and DevOps tasks · STEM and engineering ·
 
 - **Harbor Task Layout:** Instruction, agent environment, verifier image, reference solution and metadata, as in the published OWE tasks.
 - **Hidden Grading:** 64 hidden package graphs across eight sizes, each solution checked exactly against every constraint.
-- **Measured:** Baseline 7/64, reference 41/64, with headroom left above the reference.
+- **Measured:** Runs end to end under Harbor (oracle 1.0, no-op 0.0). Reference 64/64, baseline 9/64, on a calibrated CPU-time budget.
 
 <p align="center">
 <img src="https://img.shields.io/badge/Format-Harbor-orange" alt="Format">
@@ -338,7 +338,7 @@ verifier rather than a hard problem. So the first job after building is to attac
 
 | Task / Benchmark | Environment | Failure Modes Targeted | Verification Method | Evidence |
 |:---|:---|:---|:---|:---|
-| [OWE-Bench task prototype](https://github.com/Miftahul87/owe-task-dependency-resolver) | Harbor task, Python container, no network | Timeouts on large graphs, partial or invalid solutions, reading hidden data | Exact constraint check on 64 hidden instances, continuous score | Baseline 7/64, reference 41/64 |
+| [OWE-Bench task prototype](https://github.com/Miftahul87/owe-task-dependency-resolver) | Harbor task, Python container, no network | Slow search on large graphs, partial or invalid solutions, reading hidden data | Exact constraint check on 64 hidden instances, calibrated CPU-time budget | Harbor oracle 1.0, no-op 0.0; reference 64/64, baseline 9/64 |
 | [Deterministic Agent Eval Harness](https://github.com/Miftahul87/deterministic-agent-eval-harness) | Network-disabled Docker, CPU and memory caps | Test tampering, runaway loops, invalid syntax | Anti-tamper diff gate, AST check, pytest exit code | Sample tasks with gold patches, CI |
 | [Incident Engineer](https://github.com/Miftahul87/incident-engineer) | Repo, logs and Python sandbox | Wrong diagnosis, patches that do not apply, regressions, edited test files | Static diff gate plus full test suite | 11/11 resolved vs 0/11 baseline |
 | [LLM Strategy Agent](https://github.com/Miftahul87/llm-strategy-agent) | Synthetic data, fixed seed | Invalid strategy specs, adversarial requests, overfitting to the training window | Schema validation, chronological holdout, automated tests | Reproducible benchmark command |
