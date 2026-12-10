@@ -52,19 +52,17 @@
 
 My day job is adversarial: take a domain problem, turn it into an executable task, then build the scorer that decides whether an agent genuinely solved it or merely looked like it did.
 
-| Where | Benchmark | What |
+| Where | Area | What I do |
 |---|---|---|
-| Handshake AI · Project Dynamo | Terminal-Bench 2 | Benchmark task development, authoring tasks that evaluate AI agents working in terminal environments. |
-| Handshake AI · Project Insight | Terminal-Bench 4 | Benchmark task development, hands-on across task authoring and grading agent output. |
-| Handshake AI · Project LUMIERE | STEM (Engineering) | Engineering-domain task authoring, where a correct answer has to come from the underlying physics rather than from pattern-matching the prompt. |
-| Chegg | STEM (Computer Science) | Subject matter expert and STEM task author in computer science, writing and reviewing worked solutions that have to be correct end to end rather than plausible. |
-| Alignerr | CFD | CFD task design on OpenFOAM, turning simulation problems into checkable engineering tasks. |
-| AfterQuery Experts | Statistical Physics & Thermodynamics | Scientific reasoning task authoring, designing physics problems to evaluate AI models and refining task difficulty based on model performance. |
-| Ethara AI · onsite | LLM post-training | LLM post-training. |
+| AfterQuery Experts · Phase Two (current) | Physics: statistical mechanics & thermodynamics | Author self-contained physics problems that frontier models fail. Each task ships a statement, a code template, a reference solution, a full derivation and numeric tests with tight tolerances, and has to pass automated difficulty checks and expert review. |
+| Handshake AI | Terminal-Bench 2 | Benchmark task development: authoring tasks that evaluate AI agents working in terminal environments. |
+| Handshake AI | Terminal-Bench 4 | Task authoring and grading of agent output. |
+| Handshake AI | STEM (engineering) | Engineering-domain tasks where the correct answer has to come from the underlying physics, not from pattern-matching the prompt. |
+| Chegg | STEM (computer science) | Subject matter expert: writing and reviewing worked solutions that must be correct end to end, not just plausible. |
+| Alignerr | CFD | Task design on OpenFOAM, turning simulation problems into checkable engineering tasks. |
+| Ethara AI · onsite | LLM post-training | Cleaned and improved post-training datasets, wrote and tested prompts, and traced where model answers went wrong. |
 
-Domains I have authored in: data engineering · STEM and engineering · computer science · computational fluid dynamics · statistical physics thermodynamics
-
-
+Domains I have authored in: terminal and DevOps tasks · STEM and engineering · computer science · computational fluid dynamics · statistical physics and thermodynamics
 
 ## ⚙️ Evaluation Harness Architecture
 
