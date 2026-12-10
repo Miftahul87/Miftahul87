@@ -241,30 +241,40 @@ verifier rather than a hard problem. So the first job after building is to attac
 
 <!-- activity:start -->
 
-**17 pull requests** to repositories I don't own · **4 merged** · 11 open
+**19 pull requests** to repositories I don't own · **8 merged** · 9 open
 
 <details open>
-<summary><b><a href="https://github.com/BasedHardware/omi">BasedHardware/omi</a></b> · 17 PRs · 4 merged</summary>
+<summary><b><a href="https://github.com/BasedHardware/omi">BasedHardware/omi</a></b> · 17 PRs · 8 merged</summary>
 
 | | Pull request |
 |---|---|
+| 🟣 merged | [#27984 fix(cli): make goal update --clear-unit actually clear the unit](https://github.com/BasedHardware/omi/pull/27984) |
+| 🟣 merged | [#27981 fix(email): non-ASCII unsubscribe token returns 400 instead of 500](https://github.com/BasedHardware/omi/pull/27981) |
 | 🟣 merged | [#27896 fix(cli): send naive from-segments timestamps as UTC](https://github.com/BasedHardware/omi/pull/27896) |
+| 🟣 merged | [#27895 fix(cli): keep auth login prompts off stdout in --json mode](https://github.com/BasedHardware/omi/pull/27895) |
+| 🟣 merged | [#27892 fix(chat): 404 generate-title for an unknown session before calling the LLM](https://github.com/BasedHardware/omi/pull/27892) |
 | 🟣 merged | [#27891 fix(google-calendar): reject inverted event time range with 400 instead of 500](https://github.com/BasedHardware/omi/pull/27891) |
 | 🟣 merged | [#27890 fix(developer-api): fall back to title for blank goal desired_outcome](https://github.com/BasedHardware/omi/pull/27890) |
 | 🟣 merged | [#27889 fix(users): validate daily summary hour before persisting other settings](https://github.com/BasedHardware/omi/pull/27889) |
 | 🟢 open | [#27985 fix(cli): reject a past --finished-at sent without --started-at](https://github.com/BasedHardware/omi/pull/27985) |
-| 🟢 open | [#27984 fix(cli): make goal update --clear-unit actually clear the unit](https://github.com/BasedHardware/omi/pull/27984) |
 | 🟢 open | [#27983 fix(goals): fall back to title for blank desired_outcome on goal create](https://github.com/BasedHardware/omi/pull/27983) |
 | 🟢 open | [#27982 fix(developer): reject invalid memory visibility before writing content](https://github.com/BasedHardware/omi/pull/27982) |
-| 🟢 open | [#27981 fix(email): non-ASCII unsubscribe token returns 400 instead of 500](https://github.com/BasedHardware/omi/pull/27981) |
-| 🟢 open | [#27895 fix(cli): keep auth login prompts off stdout in --json mode](https://github.com/BasedHardware/omi/pull/27895) |
-| 🟢 open | [#27892 fix(chat): 404 generate-title for an unknown session before calling the LLM](https://github.com/BasedHardware/omi/pull/27892) |
 | 🟢 open | [#27887 fix(mcp): reject non-string date and timestamp arguments with -32602](https://github.com/BasedHardware/omi/pull/27887) |
 | | [and 5 more →](https://github.com/BasedHardware/omi/pulls?q=is%3Apr+author%3AMiftahul87) |
 
 </details>
 
-<sub>Auto-updated from the GitHub API · last run 10 Dec 2026, 07:09 UTC</sub>
+<details>
+<summary><b><a href="https://github.com/langfuse/langfuse">langfuse/langfuse</a></b> · 2 PRs · 0 merged</summary>
+
+| | Pull request |
+|---|---|
+| 🟢 open | [#21880 fix(web): use singular units in relative comment timestamps](https://github.com/langfuse/langfuse/pull/21880) |
+| 🟢 open | [#21879 fix(web): roll durations that round to 60s over to minutes](https://github.com/langfuse/langfuse/pull/21879) |
+
+</details>
+
+<sub>Auto-updated from the GitHub API · last run 10 Dec 2026, 17:20 UTC</sub>
 
 <!-- activity:end -->
 
