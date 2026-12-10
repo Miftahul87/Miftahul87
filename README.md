@@ -33,6 +33,16 @@
 <img src="https://img.shields.io/badge/OPEN_SOURCE-333333?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
+<br/>
+
+<a href="https://github.com/BasedHardware/omi/pulls?q=is%3Apr+author%3AMiftahul87+is%3Amerged">
+<img src="https://img.shields.io/github/issues-search/BasedHardware/omi?query=is%3Apr%20author%3AMiftahul87%20is%3Amerged&label=omi%20%C2%B7%20merged%20PRs&style=for-the-badge&logo=github&logoColor=white&labelColor=1f2328&color=8250df" alt="Merged pull requests to BasedHardware/omi"/>
+</a>
+
+<a href="https://github.com/BasedHardware/omi/pulls?q=is%3Apr+author%3AMiftahul87">
+<img src="https://img.shields.io/github/issues-search/BasedHardware/omi?query=is%3Apr%20author%3AMiftahul87&label=omi%20%C2%B7%20pull%20requests&style=for-the-badge&logo=git&logoColor=white&labelColor=1f2328&color=0d9488" alt="All pull requests to BasedHardware/omi"/>
+</a>
+
 </div>
 
 ---
