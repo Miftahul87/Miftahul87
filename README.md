@@ -307,7 +307,23 @@ Before a task goes out, I attack it the way a lazy or lucky agent would:
 
 ## Projects
 
-### 01 / Reward Hack Gym
+### 01 / Bench Audit
+
+**Finds Benchmark Tasks Whose Tests Accept Wrong Solutions**
+
+[GitHub Repository](https://github.com/Miftahul87/bench-audit)
+
+- Built a command-line tool that puts one small bug into a task's reference solution and checks whether the task's own tests catch it.
+
+- Found 32 of 164 HumanEval tasks and 217 of 974 MBPP tasks whose tests pass a wrong solution.
+
+- Reports each one with an input where the wrong solution and the reference disagree, ready to review as a new test.
+
+- Checked the findings against EvalPlus's stronger tests and input rules: 30 of 31 flagged HumanEval tasks and 51 of 62 MBPP tasks held up.
+
+- Needs no model or API key, and can gate a CI job.
+
+### 02 / Reward Hack Gym
 
 **RL Environment for Code Repair**
 
@@ -323,7 +339,7 @@ Before a task goes out, I attack it the way a lazy or lucky agent would:
 
 - With hidden tests, 5 of 10 runs learned to fix more than half the bugs in unseen programs (mean 32%, best 95%).
 
-### 02 / Incident Engineer
+### 03 / Incident Engineer
 
 **Agentic Root-Cause Debugging**
 
@@ -339,7 +355,7 @@ Before a task goes out, I attack it the way a lazy or lucky agent would:
 
 - Average execution: approximately 5 minutes and $0.0079 per task.
   
-### 03 / Cloud-Native DevOps
+### 04 / Cloud-Native DevOps
 
 **Infrastructure & Deployment Platform**
 
@@ -355,7 +371,7 @@ Before a task goes out, I attack it the way a lazy or lucky agent would:
 
 - Implemented automated build and deployment using GitHub Actions.
 
-### 04 / LLM Strategy Agent
+### 05 / LLM Strategy Agent
 
 **Strategy Generation & Evaluation Harness**
 
@@ -371,7 +387,7 @@ Before a task goes out, I attack it the way a lazy or lucky agent would:
 
 - Built a Numba-based backtesting engine processing 25,000 parameter combinations in under one second.
   
-### 05 / Deterministic AI Agent Evaluation Harness
+### 06 / Deterministic AI Agent Evaluation Harness
 
 **Sandboxed Benchmark & Verification Engine**
 
