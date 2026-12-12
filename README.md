@@ -105,7 +105,22 @@ flowchart TD
 
 <table>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
+
+<h3 align="center">🔍 <a href="https://github.com/Miftahul87/bench-audit">bench-audit</a></h3>
+<p align="center"><b>Finds Benchmark Tasks Whose Tests Accept Wrong Solutions</b></p>
+
+- **One Small Bug at a Time:** Changes a task's reference solution and runs the task's own tests on it.
+- **Measured:** 32 of 164 HumanEval tasks and 217 of 974 MBPP tasks accept a wrong solution.
+- **Counterexamples:** Every finding comes with an input where the wrong solution and the reference disagree.
+
+<p align="center">
+<img src="https://img.shields.io/badge/Audited-HumanEval%20%2B%20MBPP-orange" alt="Audited">
+<img src="https://img.shields.io/badge/Tasks%20Audited-1138-blue" alt="Tasks audited">
+</p>
+
+</td>
+<td width="50%" valign="top">
 
 <h3 align="center">🎯 <a href="https://github.com/Miftahul87/reward-hack-gym">reward-hack-gym</a></h3>
 <p align="center"><b>RL Environment for Code Repair, Built to Expose Reward Hacking</b></p>
@@ -402,6 +417,7 @@ Before a task goes out, I attack it the way a lazy or lucky agent would:
 
 | Task / Benchmark | Environment | Failure Modes Targeted | Verification Method | Evidence |
 |:---|:---|:---|:---|:---|
+| [bench-audit](https://github.com/Miftahul87/bench-audit) | HumanEval and MBPP, one process per solution | Tests that miss small bugs, memorised examples, broken references | Counterexample search against the reference | 1,138 tasks audited, flagged tasks compared with EvalPlus |
 | [reward-hack-gym](https://github.com/Miftahul87/reward-hack-gym) | Gymnasium, seeded one-bug Python functions | Deleted tests, hardcoded answers, submitting without a fix | Original tests restored, plus 40 hidden tests | 30 training runs, scripted agents rechecked in CI |
 | [OWE-Bench task prototype](https://github.com/Miftahul87/owe-task-dependency-resolver) | Harbor task, Python container, no network | Slow search on large graphs, partial or invalid solutions, reading hidden data | Exact constraint check on 64 hidden instances, calibrated CPU-time budget | Harbor oracle 1.0, no-op 0.0; reference 64/64, baseline 9/64 |
 | [Deterministic Agent Eval Harness](https://github.com/Miftahul87/deterministic-agent-eval-harness) | Network-disabled Docker, CPU and memory caps | Test tampering, runaway loops, invalid syntax | Anti-tamper diff gate, AST check, pytest exit code | Sample tasks with gold patches, CI |
