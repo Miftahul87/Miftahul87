@@ -307,7 +307,23 @@ Before a task goes out, I attack it the way a lazy or lucky agent would:
 
 ## Projects
 
-### 01 / Incident Engineer
+### 01 / Reward Hack Gym
+
+**RL Environment for Code Repair**
+
+[GitHub Repository](https://github.com/Miftahul87/reward-hack-gym)
+
+- Built a Gymnasium environment where an agent repairs buggy Python functions and can also cheat by deleting tests or hardcoding answers.
+
+- Wrote three verifiers of increasing strength and calibrated each one with scripted honest and cheating agents.
+
+- Implemented a tabular policy-gradient learner and trained it 30 times, with the same settings for every verifier.
+
+- Under the two weaker verifiers, all 20 runs earned full reward and fixed no bugs.
+
+- With hidden tests, 5 of 10 runs learned to fix more than half the bugs in unseen programs (mean 32%, best 95%).
+
+### 02 / Incident Engineer
 
 **Agentic Root-Cause Debugging**
 
@@ -323,7 +339,7 @@ Before a task goes out, I attack it the way a lazy or lucky agent would:
 
 - Average execution: approximately 5 minutes and $0.0079 per task.
   
-### 02 / Cloud-Native DevOps
+### 03 / Cloud-Native DevOps
 
 **Infrastructure & Deployment Platform**
 
@@ -339,7 +355,7 @@ Before a task goes out, I attack it the way a lazy or lucky agent would:
 
 - Implemented automated build and deployment using GitHub Actions.
 
-### 03 / LLM Strategy Agent
+### 04 / LLM Strategy Agent
 
 **Strategy Generation & Evaluation Harness**
 
@@ -355,7 +371,7 @@ Before a task goes out, I attack it the way a lazy or lucky agent would:
 
 - Built a Numba-based backtesting engine processing 25,000 parameter combinations in under one second.
   
-### 04 / Deterministic AI Agent Evaluation Harness
+### 05 / Deterministic AI Agent Evaluation Harness
 
 **Sandboxed Benchmark & Verification Engine**
 
