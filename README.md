@@ -105,6 +105,23 @@ flowchart TD
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+<h3 align="center">🎯 <a href="https://github.com/Miftahul87/reward-hack-gym">reward-hack-gym</a></h3>
+<p align="center"><b>RL Environment for Code Repair, Built to Expose Reward Hacking</b></p>
+
+- **Gymnasium Environment:** An agent repairs one-bug Python functions and can also delete tests or hardcode answers.
+- **Same Learner, Three Verifiers:** With the two weaker verifiers, all 20 training runs earned full reward and fixed no bugs.
+- **Hidden Tests:** Cheating paid nothing, and 5 of 10 runs learned to fix more than half the bugs in unseen programs (mean 32%, best 95%).
+
+<p align="center">
+<img src="https://img.shields.io/badge/API-Gymnasium-orange" alt="API">
+<img src="https://img.shields.io/badge/Training%20Runs-30-blue" alt="Training runs">
+</p>
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <h3 align="center">🧩 <a href="https://github.com/Miftahul87/owe-task-dependency-resolver">owe-task-dependency-resolver</a></h3>
@@ -353,6 +370,7 @@ Before a task goes out, I attack it the way a lazy or lucky agent would:
 
 | Task / Benchmark | Environment | Failure Modes Targeted | Verification Method | Evidence |
 |:---|:---|:---|:---|:---|
+| [reward-hack-gym](https://github.com/Miftahul87/reward-hack-gym) | Gymnasium, seeded one-bug Python functions | Deleted tests, hardcoded answers, submitting without a fix | Original tests restored, plus 40 hidden tests | 30 training runs, scripted agents rechecked in CI |
 | [OWE-Bench task prototype](https://github.com/Miftahul87/owe-task-dependency-resolver) | Harbor task, Python container, no network | Slow search on large graphs, partial or invalid solutions, reading hidden data | Exact constraint check on 64 hidden instances, calibrated CPU-time budget | Harbor oracle 1.0, no-op 0.0; reference 64/64, baseline 9/64 |
 | [Deterministic Agent Eval Harness](https://github.com/Miftahul87/deterministic-agent-eval-harness) | Network-disabled Docker, CPU and memory caps | Test tampering, runaway loops, invalid syntax | Anti-tamper diff gate, AST check, pytest exit code | Sample tasks with gold patches, CI |
 | [Incident Engineer](https://github.com/Miftahul87/incident-engineer) | Repo, logs and Python sandbox | Wrong diagnosis, patches that do not apply, regressions, edited test files | Static diff gate plus full test suite | 11/11 resolved vs 0/11 baseline |
