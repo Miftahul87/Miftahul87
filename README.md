@@ -213,23 +213,24 @@ Before a task goes out, I attack it the way a lazy or lucky agent would:
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Miftahul87/Miftahul87/main/assets/activity-dark-670066734a.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Miftahul87/Miftahul87/main/assets/activity-light-a9c566aad5.svg" />
-    <img src="assets/activity-light-a9c566aad5.svg" width="640" alt="Open-source pull request summary" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Miftahul87/Miftahul87/main/assets/activity-dark-649af2eaa8.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Miftahul87/Miftahul87/main/assets/activity-light-daa3928c4e.svg" />
+    <img src="assets/activity-light-daa3928c4e.svg" width="640" alt="Open-source pull request summary" />
   </picture>
 </p>
 
 <!-- activity:start -->
 
-**19 pull requests** to repositories I don't own · **10 merged** · 7 open
+**21 pull requests** to repositories I don't own · **11 merged** · 8 open
 
 <details open>
-<summary><b><a href="https://github.com/BasedHardware/omi">BasedHardware/omi</a></b> · 17 PRs · 10 merged</summary>
+<summary><b><a href="https://github.com/BasedHardware/omi">BasedHardware/omi</a></b> · 17 PRs · 11 merged</summary>
 
 | | Pull request |
 |---|---|
 | 🟣 merged | [#27985 fix(cli): reject a past --finished-at sent without --started-at](https://github.com/BasedHardware/omi/pull/27985) |
 | 🟣 merged | [#27984 fix(cli): make goal update --clear-unit actually clear the unit](https://github.com/BasedHardware/omi/pull/27984) |
+| 🟣 merged | [#27983 fix(goals): fall back to title for blank desired_outcome on goal create](https://github.com/BasedHardware/omi/pull/27983) |
 | 🟣 merged | [#27982 fix(developer): reject invalid memory visibility before writing content](https://github.com/BasedHardware/omi/pull/27982) |
 | 🟣 merged | [#27981 fix(email): non-ASCII unsubscribe token returns 400 instead of 500](https://github.com/BasedHardware/omi/pull/27981) |
 | 🟣 merged | [#27896 fix(cli): send naive from-segments timestamps as UTC](https://github.com/BasedHardware/omi/pull/27896) |
@@ -238,9 +239,18 @@ Before a task goes out, I attack it the way a lazy or lucky agent would:
 | 🟣 merged | [#27891 fix(google-calendar): reject inverted event time range with 400 instead of 500](https://github.com/BasedHardware/omi/pull/27891) |
 | 🟣 merged | [#27890 fix(developer-api): fall back to title for blank goal desired_outcome](https://github.com/BasedHardware/omi/pull/27890) |
 | 🟣 merged | [#27889 fix(users): validate daily summary hour before persisting other settings](https://github.com/BasedHardware/omi/pull/27889) |
-| 🟢 open | [#27983 fix(goals): fall back to title for blank desired_outcome on goal create](https://github.com/BasedHardware/omi/pull/27983) |
 | 🟢 open | [#27887 fix(mcp): reject non-string date and timestamp arguments with -32602](https://github.com/BasedHardware/omi/pull/27887) |
 | | [and 5 more →](https://github.com/BasedHardware/omi/pulls?q=is%3Apr+author%3AMiftahul87) |
+
+</details>
+
+<details>
+<summary><b><a href="https://github.com/morluto/rea">morluto/rea</a></b> · 2 PRs · 0 merged</summary>
+
+| | Pull request |
+|---|---|
+| 🟢 open | [#19157 fix(nuget): keep a nested .nuspec in its folder role](https://github.com/morluto/rea/pull/19157) |
+| 🟢 open | [#19155 fix(nuget)!: read developmentDependency from package metadata](https://github.com/morluto/rea/pull/19155) |
 
 </details>
 
@@ -254,7 +264,7 @@ Before a task goes out, I attack it the way a lazy or lucky agent would:
 
 </details>
 
-<sub>Auto-updated from the GitHub API · last run 11 Dec 2026, 11:13 UTC</sub>
+<sub>Auto-updated from the GitHub API · last run 12 Dec 2026, 05:52 UTC</sub>
 
 <!-- activity:end -->
 
