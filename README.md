@@ -223,15 +223,15 @@ Before a task goes out, I attack it the way a lazy or lucky agent would:
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Miftahul87/Miftahul87/main/assets/activity-dark-649af2eaa8.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Miftahul87/Miftahul87/main/assets/activity-light-daa3928c4e.svg" />
-    <img src="assets/activity-light-daa3928c4e.svg" width="640" alt="Open-source pull request summary" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Miftahul87/Miftahul87/main/assets/activity-dark-1d98c3dd6f.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Miftahul87/Miftahul87/main/assets/activity-light-1c4f487099.svg" />
+    <img src="assets/activity-light-1c4f487099.svg" width="640" alt="Open-source pull request summary" />
   </picture>
 </p>
 
 <!-- activity:start -->
 
-**21 pull requests** to repositories I don't own · **11 merged** · 8 open
+**21 pull requests** to repositories I don't own · **13 merged** · 6 open
 
 <details open>
 <summary><b><a href="https://github.com/BasedHardware/omi">BasedHardware/omi</a></b> · 17 PRs · 11 merged</summary>
@@ -254,13 +254,13 @@ Before a task goes out, I attack it the way a lazy or lucky agent would:
 
 </details>
 
-<details>
-<summary><b><a href="https://github.com/morluto/rea">morluto/rea</a></b> · 2 PRs · 0 merged</summary>
+<details open>
+<summary><b><a href="https://github.com/morluto/rea">morluto/rea</a></b> · 2 PRs · 2 merged</summary>
 
 | | Pull request |
 |---|---|
-| 🟢 open | [#19157 fix(nuget): keep a nested .nuspec in its folder role](https://github.com/morluto/rea/pull/19157) |
-| 🟢 open | [#19155 fix(nuget)!: read developmentDependency from package metadata](https://github.com/morluto/rea/pull/19155) |
+| 🟣 merged | [#19157 fix(nuget): keep a nested .nuspec in its folder role](https://github.com/morluto/rea/pull/19157) |
+| 🟣 merged | [#19155 fix(nuget)!: read developmentDependency from package metadata](https://github.com/morluto/rea/pull/19155) |
 
 </details>
 
@@ -274,7 +274,7 @@ Before a task goes out, I attack it the way a lazy or lucky agent would:
 
 </details>
 
-<sub>Auto-updated from the GitHub API · last run 12 Dec 2026, 05:52 UTC</sub>
+<sub>Auto-updated from the GitHub API · last run 12 Dec 2026, 07:45 UTC</sub>
 
 <!-- activity:end -->
 
