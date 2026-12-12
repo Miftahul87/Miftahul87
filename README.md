@@ -12,6 +12,11 @@
   the reference solution and the deterministic verifier, across software, physics, STEM and CFD.
 </p>
 
+<p>
+  I build LLM evals and RL environments for coding agents, and I work as a Python backend engineer.<br/>
+  Based in Delhi, India · <b>open to remote work</b>
+</p>
+
 <br/>
 
 <a href="https://linkedin.com/in/md-miftahul-hoda-khan-9621b1249">
@@ -373,7 +378,8 @@ Before a task goes out, I attack it the way a lazy or lucky agent would:
 | **Backend** | FastAPI · Spring Boot · Django REST · REST API design |
 | **Data** | PostgreSQL · MySQL · MongoDB |
 | **Infra** | Docker · GitHub Actions · Terraform · AWS (EC2, VPC) · Linux |
-| **Evaluation** | Task and verifier design · reproducible environments · scorer calibration · failure analysis |
+| **Evaluation** | LLM evals · SWE-bench and Terminal-Bench style tasks · task and verifier design · reproducible environments · scorer calibration · failure analysis |
+| **RL environments** | Sandboxed tasks with deterministic 0/1 rewards for reinforcement learning (RLVR) · reward-hacking checks |
 | **Simulation** | OpenFOAM · CFD task design |
 
 
@@ -391,9 +397,10 @@ data processing at scale
 - 🤝 **Focus areas:** AI evaluation, benchmark design, task authoring and agent reliability
 - 🚀 **Platforms:** AfterQuery Experts · Handshake AI · Alignerr · Chegg · Ethara AI
 
-**Open to collaboration in:**
+**Open to remote roles and projects in:**
 
-- AI evaluation and benchmark task authoring
+- AI evaluation, LLM evals and benchmark task authoring
+- RL environments and verifiers for coding agents
 - AI agent reliability and verification
 - Backend engineering and Python
 - STEM engineering and CFD evaluation
