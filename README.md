@@ -260,18 +260,18 @@ Before a task goes out, I attack it the way a lazy or lucky agent would:
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Miftahul87/Miftahul87/main/assets/activity-dark-1d98c3dd6f.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Miftahul87/Miftahul87/main/assets/activity-light-1c4f487099.svg" />
-    <img src="assets/activity-light-1c4f487099.svg" width="640" alt="Open-source pull request summary" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Miftahul87/Miftahul87/main/assets/activity-dark-f23a4a8bac.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Miftahul87/Miftahul87/main/assets/activity-light-b8d4a248bb.svg" />
+    <img src="assets/activity-light-b8d4a248bb.svg" width="640" alt="Open-source pull request summary" />
   </picture>
 </p>
 
 <!-- activity:start -->
 
-**21 pull requests** to repositories I don't own · **13 merged** · 6 open
+**21 pull requests** to repositories I don't own · **14 merged** · 5 open
 
 <details open>
-<summary><b><a href="https://github.com/BasedHardware/omi">BasedHardware/omi</a></b> · 17 PRs · 11 merged</summary>
+<summary><b><a href="https://github.com/BasedHardware/omi">BasedHardware/omi</a></b> · 17 PRs · 12 merged</summary>
 
 | | Pull request |
 |---|---|
@@ -286,7 +286,7 @@ Before a task goes out, I attack it the way a lazy or lucky agent would:
 | 🟣 merged | [#27891 fix(google-calendar): reject inverted event time range with 400 instead of 500](https://github.com/BasedHardware/omi/pull/27891) |
 | 🟣 merged | [#27890 fix(developer-api): fall back to title for blank goal desired_outcome](https://github.com/BasedHardware/omi/pull/27890) |
 | 🟣 merged | [#27889 fix(users): validate daily summary hour before persisting other settings](https://github.com/BasedHardware/omi/pull/27889) |
-| 🟢 open | [#27887 fix(mcp): reject non-string date and timestamp arguments with -32602](https://github.com/BasedHardware/omi/pull/27887) |
+| 🟣 merged | [#27884 fix(logging): mask '@' words in sanitize_pii that are not matched emails](https://github.com/BasedHardware/omi/pull/27884) |
 | | [and 5 more →](https://github.com/BasedHardware/omi/pulls?q=is%3Apr+author%3AMiftahul87) |
 
 </details>
@@ -311,7 +311,7 @@ Before a task goes out, I attack it the way a lazy or lucky agent would:
 
 </details>
 
-<sub>Auto-updated from the GitHub API · last run 13 Dec 2026, 09:40 UTC</sub>
+<sub>Auto-updated from the GitHub API · last run 13 Dec 2026, 17:44 UTC</sub>
 
 <!-- activity:end -->
 
