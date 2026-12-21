@@ -260,15 +260,15 @@ Before a task goes out, I attack it the way a lazy or lucky agent would:
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Miftahul87/Miftahul87/main/assets/activity-dark-f23a4a8bac.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Miftahul87/Miftahul87/main/assets/activity-light-b8d4a248bb.svg" />
-    <img src="assets/activity-light-b8d4a248bb.svg" width="640" alt="Open-source pull request summary" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Miftahul87/Miftahul87/main/assets/activity-dark-f3806d456c.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Miftahul87/Miftahul87/main/assets/activity-light-ee9aff3a41.svg" />
+    <img src="assets/activity-light-ee9aff3a41.svg" width="640" alt="Open-source pull request summary" />
   </picture>
 </p>
 
 <!-- activity:start -->
 
-**21 pull requests** to repositories I don't own · **14 merged** · 5 open
+**24 pull requests** to repositories I don't own · **14 merged** · 8 open
 
 <details open>
 <summary><b><a href="https://github.com/BasedHardware/omi">BasedHardware/omi</a></b> · 17 PRs · 12 merged</summary>
@@ -302,6 +302,17 @@ Before a task goes out, I attack it the way a lazy or lucky agent would:
 </details>
 
 <details>
+<summary><b><a href="https://github.com/comet-ml/opik">comet-ml/opik</a></b> · 3 PRs · 0 merged</summary>
+
+| | Pull request |
+|---|---|
+| 🟢 open | [#10594 [issue-9806] [SDK] fix: reject non-finite BLEU weights](https://github.com/comet-ml/opik/pull/10594) |
+| 🟢 open | [#10593 [issue-9837] [SDK] fix: decode search_files output as UTF-8](https://github.com/comet-ml/opik/pull/10593) |
+| 🟢 open | [#10592 [issue-9842] [SDK] fix: keep search_files matches in files with a hyphen in the name](https://github.com/comet-ml/opik/pull/10592) |
+
+</details>
+
+<details>
 <summary><b><a href="https://github.com/langfuse/langfuse">langfuse/langfuse</a></b> · 2 PRs · 0 merged</summary>
 
 | | Pull request |
@@ -311,7 +322,7 @@ Before a task goes out, I attack it the way a lazy or lucky agent would:
 
 </details>
 
-<sub>Auto-updated from the GitHub API · last run 21 Dec 2026, 01:15 UTC</sub>
+<sub>Auto-updated from the GitHub API · last run 21 Dec 2026, 08:51 UTC</sub>
 
 <!-- activity:end -->
 
