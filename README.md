@@ -33,6 +33,12 @@
 
 <br/>
 
+<a href="https://github.com/search?q=is%3Apr+author%3AMiftahul87+is%3Amerged+-user%3AMiftahul87&type=pullrequests">
+<img src="https://img.shields.io/github/issues-search?query=is%3Apr%20author%3AMiftahul87%20is%3Amerged%20-user%3AMiftahul87&label=total%20%C2%B7%20merged%20PRs%20(all%20repos)&style=for-the-badge&logo=github&logoColor=white&labelColor=1f2328&color=16a34a" alt="Merged pull requests across all repositories"/>
+</a>
+
+<br/>
+
 <a href="https://github.com/BasedHardware/omi/pulls?q=is%3Apr+author%3AMiftahul87+is%3Amerged">
 <img src="https://img.shields.io/github/issues-search/BasedHardware/omi?query=is%3Apr%20author%3AMiftahul87%20is%3Amerged&label=omi%20%C2%B7%20merged%20PRs&style=for-the-badge&logo=github&logoColor=white&labelColor=1f2328&color=8250df" alt="Merged pull requests to BasedHardware/omi"/>
 </a>
@@ -49,6 +55,16 @@
 
 <a href="https://github.com/morluto/rea/pulls?q=is%3Apr+author%3AMiftahul87">
 <img src="https://img.shields.io/github/issues-search/morluto/rea?query=is%3Apr%20author%3AMiftahul87&label=rea%20%C2%B7%20pull%20requests&style=for-the-badge&logo=git&logoColor=white&labelColor=1f2328&color=0d9488" alt="All pull requests to morluto/rea"/>
+</a>
+
+<br/>
+
+<a href="https://github.com/comet-ml/opik/pulls?q=is%3Apr+author%3AMiftahul87+is%3Amerged">
+<img src="https://img.shields.io/github/issues-search/comet-ml/opik?query=is%3Apr%20author%3AMiftahul87%20is%3Amerged&label=opik%20%C2%B7%20merged%20PRs&style=for-the-badge&logo=github&logoColor=white&labelColor=1f2328&color=8250df" alt="Merged pull requests to comet-ml/opik"/>
+</a>
+
+<a href="https://github.com/comet-ml/opik/pulls?q=is%3Apr+author%3AMiftahul87">
+<img src="https://img.shields.io/github/issues-search/comet-ml/opik?query=is%3Apr%20author%3AMiftahul87&label=opik%20%C2%B7%20pull%20requests&style=for-the-badge&logo=git&logoColor=white&labelColor=1f2328&color=0d9488" alt="All pull requests to comet-ml/opik"/>
 </a>
 
 </div>
